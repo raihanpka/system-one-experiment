@@ -1,0 +1,14 @@
+{
+  "metrics": {
+    "Source accuracy": 0.9398,
+    "Fields right": 0.9839,
+    "Fill precision": 0.9808,
+    "No source empty": 0.9861
+  },
+  "cases": 4,
+  "fill": {
+    "derived": 0.75,
+    "copy": 0.4,
+    "none_ceiling": 0.5
+  }
+}

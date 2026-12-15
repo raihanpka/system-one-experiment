@@ -1,0 +1,32 @@
+output,chosen_input,method,expression,score,filled,truth_available,truth_input,field_correct
+policy_number,contractRef,copy,contractRef,0.9022,True,True,contractRef,True
+insured_full_name,namaBelakang|insured_birth_date,unmapped,,0.0101,False,False,,True
+insured_birth_date,insured_birth_date,copy,insured_birth_date,0.9546,True,True,insured_birth_date,True
+insured_birth_year,insured_birth_date,expression,year(insured_birth_date),0.971,True,True,insured_birth_date,True
+insured_gender,namaBelakang,copy,namaBelakang,0.0784,False,False,,True
+insured_city,cty,copy,cty,0.8651,True,True,cty,True
+insured_province,cty,copy,cty,0.0,False,False,,True
+postal_code,cty,copy,cty,0.0,False,False,,True
+insured_address,cty|namaBelakang,expression,"concat(cty, "", "", namaBelakang)",0.2053,False,False,,True
+coverage_start_date,polStDt,copy,polStDt,0.8058,True,True,polStDt,True
+coverage_end_date,polStDt,copy,polStDt,0.0,False,False,,True
+coverage_days,polStDt|premiumReceiptDate,expression,"days_between(polStDt, premiumReceiptDate)",0.768,True,False,,False
+sum_insured_amount,coverLimit,copy,coverLimit,0.8552,True,True,coverLimit,True
+currency_code,moneyUnit,copy,moneyUnit,0.9099,True,True,moneyUnit,True
+gross_premium,premium_tax_rate|CHG_AMT_RAW,expression,CHG_AMT_RAW * (1 + premium_tax_rate),0.6103,False,True,CHG_AMT_RAW|premium_tax_rate,False
+net_premium_after_discount,discount_rate|CHG_AMT_RAW,expression,CHG_AMT_RAW * (1 - discount_rate),0.8046,True,True,CHG_AMT_RAW|discount_rate,True
+claim_number,claim-number,copy,claim-number,0.9562,True,True,claim-number,True
+claim_incident_date,premiumReceiptDate,copy,premiumReceiptDate,0.0,False,False,,True
+claim_age_days,polStDt|premiumReceiptDate,expression,"days_between(polStDt, premiumReceiptDate)",0.6802,False,False,,True
+claimed_amount,claimed_amount,copy,claimed_amount,0.8727,True,True,claimed_amount,True
+deductible_amount,claimed_amount,copy,claimed_amount,0.0,False,False,,True
+net_claim_payable,claimed_amount|CHG_AMT_RAW,expression,claimed_amount - CHG_AMT_RAW,0.3802,False,False,,True
+claim_paid_amount,claim_paid_amount,copy,claim_paid_amount,0.9291,True,True,claim_paid_amount,True
+claim_paid_ratio,claim_paid_amount|CHG_AMT_RAW,expression,claim_paid_amount / CHG_AMT_RAW,0.2987,False,True,claim_paid_amount|CHG_AMT_RAW,False
+claim_status,kodeStatusKlaim,expression,"lookup(kodeStatusKlaim, {""A"": ""Approved"", ""R"": ""Rejected"", ""P"": ""Pending""})",0.9384,True,True,kodeStatusKlaim,True
+agent_id,agent_id,copy,agent_id,0.9634,True,True,agent_id,True
+account_number,contractRef,copy,contractRef,0.0,False,False,,True
+transaction_date,premiumReceiptDate,copy,premiumReceiptDate,0.4222,True,False,,False
+transaction_amount,transaction-fee-amount,copy,transaction-fee-amount,0.0,False,False,,True
+transaction_fee_amount,transaction-fee-amount,copy,transaction-fee-amount,0.9312,True,True,transaction-fee-amount,True
+total_charge,CHG_AMT_RAW|transaction-fee-amount,expression,CHG_AMT_RAW + transaction-fee-amount,0.8914,True,False,,False
