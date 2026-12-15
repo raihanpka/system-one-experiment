@@ -1,0 +1,32 @@
+output,chosen_input,roles,method,expression,score,p_present,p_none,filled,truth_available,truth_input,field_correct
+policy_number,ContractRef,Official policy identifier<-ContractRef,copy,ContractRef,0.5057,0.5057,0.4841,True,True,ContractRef,True
+insured_full_name,Surname,given name<-none|family name<-Surname,none,,0.0,0.0,0.9995,False,False,,True
+insured_birth_date,BornOn,Date of birth of the insured<-BornOn,copy,BornOn,0.9971,0.9971,0.0026,True,True,BornOn,True
+insured_birth_year,BornOn,date of birth of the insured<-BornOn,expression,year(BornOn),0.9994,0.9994,0.0005,True,True,BornOn,True
+insured_gender,Sex,Gender of the insured<-Sex,copy,Sex,0.9656,0.9656,0.0291,True,True,Sex,True
+insured_city,Town,City of the insured address<-Town,copy,Town,0.9265,0.9265,0.0686,True,True,Town,True
+insured_province,StateRegion,Province of the insured address<-StateRegion,copy,StateRegion,0.9484,0.9484,0.0479,True,True,StateRegion,True
+postal_code,,Postal code of the insured address<-none,none,,0.0,0.0,0.9573,False,True,Zip,False
+insured_address,Town|StateRegion,city<-Town|province<-StateRegion|postal code<-none,none,,0.0,0.0,0.5649,False,True,Town|StateRegion|Zip,False
+coverage_start_date,EffectiveDate,Date coverage begins<-EffectiveDate,copy,EffectiveDate,0.7124,0.7124,0.2704,True,True,EffectiveDate,True
+coverage_end_date,ExpiryDate,Date coverage ends<-ExpiryDate,copy,ExpiryDate,0.9495,0.9495,0.0462,True,True,ExpiryDate,True
+coverage_days,EffectiveDate|ExpiryDate,coverage start<-EffectiveDate|coverage end<-ExpiryDate,expression,"days_between(EffectiveDate, ExpiryDate)",0.9637,0.9637,0.0295,True,True,EffectiveDate|ExpiryDate,True
+sum_insured_amount,CoverLimit,Maximum payout under the policy<-CoverLimit,copy,CoverLimit,0.819,0.819,0.1471,True,True,CoverLimit,True
+currency_code,MoneyUnit,Currency of all amounts<-MoneyUnit,copy,MoneyUnit,0.9918,0.9918,0.0068,True,True,MoneyUnit,True
+gross_premium,BaseCharge,base premium<-BaseCharge|tax rate<-none,none,,0.0,0.0,0.986,False,False,,True
+net_premium_after_discount,BaseCharge|RebateRate,base premium<-BaseCharge|discount rate<-RebateRate,expression,BaseCharge * (1 - RebateRate),0.6962,0.6962,0.3038,False,True,BaseCharge|RebateRate,False
+claim_number,,Official claim identifier<-none,none,,0.0,0.0,0.5031,False,True,CaseRef,False
+claim_incident_date,LossDate,Date of the insured event<-LossDate,copy,LossDate,0.9345,0.9345,0.0616,True,True,LossDate,True
+claim_age_days,EffectiveDate|LossDate,coverage start<-EffectiveDate|the incident<-LossDate,expression,"days_between(EffectiveDate, LossDate)",0.9717,0.9717,0.02,True,True,EffectiveDate|LossDate,True
+claimed_amount,RequestedPayout,Amount requested in the claim<-RequestedPayout,copy,RequestedPayout,0.9365,0.9365,0.0577,True,True,RequestedPayout,True
+deductible_amount,Excess,Deductible borne by the insured<-Excess,copy,Excess,0.8206,0.8206,0.1617,True,True,Excess,True
+net_claim_payable,RequestedPayout|Excess,claimed amount<-RequestedPayout|deductible<-Excess,expression,RequestedPayout - Excess,0.5999,0.5999,0.3377,False,True,RequestedPayout|Excess,False
+claim_paid_amount,,Amount already paid on the claim<-none,none,,0.0,0.0,0.9762,False,False,,True
+claim_paid_ratio,RequestedPayout|BaseCharge,paid amount<-RequestedPayout|base premium<-BaseCharge,expression,RequestedPayout / BaseCharge,0.4876,0.4876,0.4667,False,False,,True
+claim_status,,"code for claim status in words (approved, rejected, pending)<-none",none,,0.0,0.0,0.5465,False,True,CaseState,False
+agent_id,,Selling agent identifier<-none,none,,0.0,0.0,0.5155,False,True,BrokerId,False
+account_number,,Customer account number<-none,none,,0.0,0.0,0.9867,False,False,,True
+transaction_date,,Booking date of the transaction<-none,none,,0.0,0.0,0.778,False,True,PostingDate,False
+transaction_amount,,Transaction amount<-none,none,,0.0,0.0,0.6778,False,False,,True
+transaction_fee_amount,ServiceCharge,Fee charged on the transaction<-ServiceCharge,copy,ServiceCharge,0.5762,0.5762,0.351,True,True,ServiceCharge,True
+total_charge,BaseCharge|ServiceCharge,transaction amount<-BaseCharge|fee<-ServiceCharge,expression,BaseCharge + ServiceCharge,0.4128,0.4128,0.2701,False,False,,True

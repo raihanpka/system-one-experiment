@@ -1,0 +1,32 @@
+output,chosen_input,method,expression,score,filled,truth_available,truth_input,field_correct
+policy_number,COV_UNIQ_KEY,copy,COV_UNIQ_KEY,0.873,True,True,COV_UNIQ_KEY,True
+insured_full_name,PRTY_NM_1|PRTY_NM_2,expression,"concat(PRTY_NM_1, "" "", PRTY_NM_2)",0.9669,True,True,PRTY_NM_1|PRTY_NM_2,True
+insured_birth_date,PRTY_NM_2,unmapped,,0.0184,False,False,,True
+insured_birth_year,PRTY_NM_2,unmapped,,0.0247,False,False,,True
+insured_gender,PRTY_NM_1,copy,PRTY_NM_1,0.1833,False,False,,True
+insured_city,OBJ_INFO_ADDR_Z,copy,OBJ_INFO_ADDR_Z,0.0,False,False,,True
+insured_province,OBJ_INFO_ADDR_Z,copy,OBJ_INFO_ADDR_Z,0.0,False,False,,True
+postal_code,OBJ_INFO_ADDR_Z,copy,OBJ_INFO_ADDR_Z,0.9068,True,True,OBJ_INFO_ADDR_Z,True
+insured_address,OBJ_INFO_ADDR_Z|LDG_OWNR_KEY,expression,"concat(LDG_OWNR_KEY, "", "", OBJ_INFO_ADDR_Z)",0.0743,False,False,,True
+coverage_start_date,PERIOD_FROM_X,copy,PERIOD_FROM_X,0.9109,True,True,PERIOD_FROM_X,True
+coverage_end_date,PERIOD_TO_X,copy,PERIOD_TO_X,0.9222,True,True,PERIOD_TO_X,True
+coverage_days,PERIOD_TO_X|PERIOD_FROM_X,expression,"days_between(PERIOD_FROM_X, PERIOD_TO_X)",0.9467,True,True,PERIOD_FROM_X|PERIOD_TO_X,True
+sum_insured_amount,LMT_VAL_MAX,copy,LMT_VAL_MAX,0.804,True,True,LMT_VAL_MAX,True
+currency_code,VAL_UNIT_CD,copy,VAL_UNIT_CD,0.9151,True,True,VAL_UNIT_CD,True
+gross_premium,CHG_LVY_PCT|MVT_AMT_MAIN,expression,MVT_AMT_MAIN * (1 + CHG_LVY_PCT),0.4462,False,False,,True
+net_premium_after_discount,CHG_LVY_PCT|MVT_AMT_MAIN,expression,MVT_AMT_MAIN * (1 - CHG_LVY_PCT),0.4338,False,False,,True
+claim_number,EVT_CASE_KEY,copy,EVT_CASE_KEY,0.9336,True,True,EVT_CASE_KEY,True
+claim_incident_date,EVT_DT_LOSS,copy,EVT_DT_LOSS,0.9134,True,True,EVT_DT_LOSS,True
+claim_age_days,EVT_DT_LOSS|PERIOD_FROM_X,expression,"days_between(PERIOD_FROM_X, EVT_DT_LOSS)",0.9498,True,True,PERIOD_FROM_X|EVT_DT_LOSS,True
+claimed_amount,EVT_AMT_REQ,copy,EVT_AMT_REQ,0.8828,True,True,EVT_AMT_REQ,True
+deductible_amount,EVT_AMT_SELF,copy,EVT_AMT_SELF,0.8549,True,True,EVT_AMT_SELF,True
+net_claim_payable,EVT_AMT_SELF|EVT_AMT_REQ,expression,EVT_AMT_REQ - EVT_AMT_SELF,0.5367,False,True,EVT_AMT_REQ|EVT_AMT_SELF,False
+claim_paid_amount,EVT_AMT_DONE,copy,EVT_AMT_DONE,0.8395,True,True,EVT_AMT_DONE,True
+claim_paid_ratio,EVT_AMT_DONE|MVT_AMT_MAIN,expression,EVT_AMT_DONE / MVT_AMT_MAIN,0.3902,False,False,,True
+claim_status,EVT_PHS_CD,expression,"lookup(EVT_PHS_CD, {""A"": ""Approved"", ""R"": ""Rejected"", ""P"": ""Pending""})",0.9079,True,True,EVT_PHS_CD,True
+agent_id,SLS_CHNL_KEY,copy,SLS_CHNL_KEY,0.9302,True,True,SLS_CHNL_KEY,True
+account_number,LDG_OWNR_KEY,copy,LDG_OWNR_KEY,0.5143,True,True,LDG_OWNR_KEY,True
+transaction_date,MVT_DT_POST,copy,MVT_DT_POST,0.8432,True,True,MVT_DT_POST,True
+transaction_amount,MVT_AMT_MAIN,copy,MVT_AMT_MAIN,0.2831,False,True,MVT_AMT_MAIN,False
+transaction_fee_amount,CHG_LVY_PCT,copy,CHG_LVY_PCT,0.3932,False,True,MVT_AMT_SVC,False
+total_charge,MVT_AMT_SVC|CHG_LVY_PCT,expression,MVT_AMT_SVC * (1 + CHG_LVY_PCT),0.2049,False,True,MVT_AMT_MAIN|MVT_AMT_SVC,False

@@ -1,0 +1,11 @@
+{
+  "metrics": {
+    "Source accuracy": 0.9664,
+    "Fields right": 0.871
+  },
+  "cases": 4,
+  "fill": {
+    "derived": 0.7,
+    "copy": 0.4
+  }
+}

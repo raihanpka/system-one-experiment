@@ -1,0 +1,32 @@
+output,chosen_input,method,expression,score,filled,truth_available,truth_input,field_correct
+policy_number,contract_ref,copy,contract_ref,0.8861,True,True,contract_ref,True
+insured_full_name,surname|given_name,expression,"concat(given_name, "" "", surname)",0.9881,True,True,given_name|surname,True
+insured_birth_date,born_on,copy,born_on,0.968,True,True,born_on,True
+insured_birth_year,born_on,expression,year(born_on),0.9721,True,True,born_on,True
+insured_gender,given_name,copy,given_name,0.519,True,False,,False
+insured_city,state_region,copy,state_region,0.0,False,False,,True
+insured_province,state_region,copy,state_region,0.746,True,True,state_region,True
+postal_code,zip,copy,zip,0.9405,True,True,zip,True
+insured_address,zip|state_region,expression,"concat(state_region, "", "", zip)",0.4694,False,False,,True
+coverage_start_date,effective_date,copy,effective_date,0.9362,True,True,effective_date,True
+coverage_end_date,expiry_date,copy,expiry_date,0.9191,True,True,expiry_date,True
+coverage_days,expiry_date|effective_date,expression,"days_between(effective_date, expiry_date)",0.9573,True,True,effective_date|expiry_date,True
+sum_insured_amount,cover_limit,copy,cover_limit,0.8355,True,True,cover_limit,True
+currency_code,base_charge,copy,base_charge,0.057,False,False,,True
+gross_premium,levy_rate|base_charge,expression,base_charge * (1 + levy_rate),0.8101,True,True,base_charge|levy_rate,True
+net_premium_after_discount,rebate_rate|base_charge,expression,base_charge * (1 - rebate_rate),0.9198,True,True,base_charge|rebate_rate,True
+claim_number,contract_ref,copy,contract_ref,0.0,False,False,,True
+claim_incident_date,posting_date,copy,posting_date,0.0,False,False,,True
+claim_age_days,posting_date|effective_date,expression,"days_between(effective_date, posting_date)",0.8764,True,False,,False
+claimed_amount,requested_payout,copy,requested_payout,0.8835,True,True,requested_payout,True
+deductible_amount,excess,copy,excess,0.8815,True,True,excess,True
+net_claim_payable,excess|requested_payout,expression,requested_payout - excess,0.4984,False,True,requested_payout|excess,False
+claim_paid_amount,settled_sum,copy,settled_sum,0.7517,True,True,settled_sum,True
+claim_paid_ratio,base_charge|settled_sum,expression,settled_sum / base_charge,0.416,False,True,settled_sum|base_charge,False
+claim_status,case_state,expression,"lookup(case_state, {""A"": ""Approved"", ""R"": ""Rejected"", ""P"": ""Pending""})",0.9139,True,True,case_state,True
+agent_id,ledger_ref,copy,ledger_ref,0.0,False,False,,True
+account_number,ledger_ref,copy,ledger_ref,0.3176,False,True,ledger_ref,False
+transaction_date,posting_date,copy,posting_date,0.8591,True,True,posting_date,True
+transaction_amount,movement_value,copy,movement_value,0.5318,True,True,movement_value,True
+transaction_fee_amount,service_charge,copy,service_charge,0.5063,True,True,service_charge,True
+total_charge,service_charge|movement_value,expression,service_charge + movement_value,0.3692,False,True,movement_value|service_charge,False
