@@ -26,6 +26,7 @@ class Knowledge:
     tables: tuple[dict, ...] = ()  # code -> label
     prompts: tuple[tuple[str, str], ...] = ()  # prompt name -> template override
     policy: Policy | None = None  # fill floors calibrated for this dataset and model
+    dictionary: tuple[tuple[str, str], ...] = ()  # input column -> meaning (task input)
 
     @classmethod
     def load(cls, folder) -> Knowledge:
@@ -48,7 +49,22 @@ class Knowledge:
                     for k, v in raw.items()
                 )
             )
-        return cls(outputs, tuple(tables), prompts, Policy.load(folder))
+        dictionary = ()
+        dictionary_file = folder / "dictionary.json"
+        if dictionary_file.exists():
+            raw = json.loads(dictionary_file.read_text(encoding="utf-8"))
+            dictionary = tuple(sorted((k, str(v)) for k, v in raw.items()))
+        return cls(
+            outputs,
+            tuple(tables),
+            prompts,
+            Policy.load(folder),
+            dictionary,
+        )
+
+    @property
+    def meanings(self) -> dict:
+        return dict(self.dictionary)
 
     def save(self, folder) -> None:
         folder = Path(folder)
@@ -74,6 +90,11 @@ class Knowledge:
             )
         if self.policy:
             self.policy.save(folder)
+        if self.dictionary:
+            (folder / "dictionary.json").write_text(
+                json.dumps(dict(self.dictionary), indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+            )
 
     # the folder's overrides first, then the chosen backend (built-in file registry or MLflow)
     def registry(self, base=None):

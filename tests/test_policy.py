@@ -4,7 +4,7 @@ import json
 
 import pytest
 
-from column_mapping.knowledge import Knowledge
+from column_mapping.knowledge import Knowledge, Output
 from column_mapping.mapper import Fill
 from column_mapping.policy import Policy
 
@@ -38,6 +38,16 @@ def test_a_policy_outside_zero_to_one_is_rejected():
         Policy(derived=1.2)
     with pytest.raises(ValueError):
         Policy(copy=-0.1)
+
+
+def test_knowledge_round_trips_a_data_dictionary(tmp_path):
+    knowledge = Knowledge(
+        (Output("x", "string", "X"),),
+        dictionary=(("CHG_AMT_RAW", "base premium before tax and discount"),),
+    )
+    knowledge.save(tmp_path)
+    loaded = Knowledge.load(tmp_path)
+    assert loaded.meanings == {"CHG_AMT_RAW": "base premium before tax and discount"}
 
 
 def test_knowledge_loads_and_saves_the_policy(tmp_path):
