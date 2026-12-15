@@ -1,0 +1,32 @@
+output,chosen_input,roles,method,expression,score,p_present,p_none,filled,truth_available,truth_input,field_correct
+policy_number,pol no,Official policy identifier<-pol no,copy,pol no,0.8804,0.8804,0.1184,True,True,pol no,True
+insured_full_name,given name,given name<-given name|family name<-none,none,,0.0,0.0,0.9996,False,False,,True
+insured_birth_date,tgl lahir,Date of birth of the insured<-tgl lahir,copy,tgl lahir,0.9913,0.9913,0.0077,True,True,tgl lahir,True
+insured_birth_year,tgl lahir,date of birth of the insured<-tgl lahir,expression,year(tgl lahir),0.9934,0.9934,0.0058,True,True,tgl lahir,True
+insured_gender,gndr,Gender of the insured<-gndr,copy,gndr,0.8926,0.8926,0.1043,True,True,gndr,True
+insured_city,town,City of the insured address<-town,copy,town,0.8425,0.8425,0.1566,True,True,town,True
+insured_province,insured_province,Province of the insured address<-insured_province,copy,insured_province,0.9978,0.9978,0.0012,True,True,insured_province,True
+postal_code,,Postal code of the insured address<-none,none,,0.0,0.0,0.9993,False,False,,True
+insured_address,town|insured_province,city<-town|province<-insured_province|postal code<-none,none,,0.0,0.0,0.9979,False,False,,True
+coverage_start_date,tgl mulai polis,Date coverage begins<-tgl mulai polis,copy,tgl mulai polis,0.7726,0.7726,0.2171,True,True,tgl mulai polis,True
+coverage_end_date,PERIOD_TO_X,Date coverage ends<-PERIOD_TO_X,copy,PERIOD_TO_X,0.6237,0.6237,0.3743,True,True,PERIOD_TO_X,True
+coverage_days,tgl mulai polis|PERIOD_TO_X,coverage start<-tgl mulai polis|coverage end<-PERIOD_TO_X,expression,"days_between(tgl mulai polis, PERIOD_TO_X)",0.8584,0.8584,0.1161,True,True,tgl mulai polis|PERIOD_TO_X,True
+sum_insured_amount,sum ins,Maximum payout under the policy<-sum ins,copy,sum ins,0.9374,0.9374,0.0342,True,True,sum ins,True
+currency_code,currencyCode,Currency of all amounts<-currencyCode,copy,currencyCode,0.9991,0.9991,0.0006,True,True,currencyCode,True
+gross_premium,,base premium<-none|tax rate<-none,none,,0.0,0.0,0.9965,False,False,,True
+net_premium_after_discount,persen diskon,base premium<-none|discount rate<-persen diskon,none,,0.0,0.0,0.5043,False,False,,True
+claim_number,claimNumber,Official claim identifier<-claimNumber,copy,claimNumber,0.937,0.937,0.0601,True,True,claimNumber,True
+claim_incident_date,loss date,Date of the insured event<-loss date,copy,loss date,0.9674,0.9674,0.0309,True,True,loss date,True
+claim_age_days,tgl mulai polis|loss date,coverage start<-tgl mulai polis|the incident<-loss date,expression,"days_between(tgl mulai polis, loss date)",0.9867,0.9867,0.01,True,True,tgl mulai polis|loss date,True
+claimed_amount,jumlah klaim,Amount requested in the claim<-jumlah klaim,copy,jumlah klaim,0.6227,0.6227,0.3654,True,True,jumlah klaim,True
+deductible_amount,,Deductible borne by the insured<-none,none,,0.0,0.0,0.9302,False,False,,True
+net_claim_payable,jumlah klaim,claimed amount<-jumlah klaim|deductible<-none,none,,0.0,0.0,0.9133,False,False,,True
+claim_paid_amount,jumlah dibayar,Amount already paid on the claim<-jumlah dibayar,copy,jumlah dibayar,0.8993,0.8993,0.0936,True,True,jumlah dibayar,True
+claim_paid_ratio,jumlah dibayar,paid amount<-jumlah dibayar|base premium<-none,none,,0.0,0.0,0.5156,False,False,,True
+claim_status,,"code for claim status in words (approved, rejected, pending)<-none",none,,0.0,0.0,0.9778,False,False,,True
+agent_id,AgentId,Selling agent identifier<-AgentId,copy,AgentId,0.8906,0.8906,0.1008,True,True,AgentId,True
+account_number,ACCOUNT_NUMBER,Customer account number<-ACCOUNT_NUMBER,copy,ACCOUNT_NUMBER,0.964,0.964,0.0325,True,True,ACCOUNT_NUMBER,True
+transaction_date,transaction_date,Booking date of the transaction<-transaction_date,copy,transaction_date,0.9118,0.9118,0.0794,True,True,transaction_date,True
+transaction_amount,nominal transaksi,Transaction amount<-nominal transaksi,copy,nominal transaksi,0.7052,0.7052,0.2238,True,True,nominal transaksi,True
+transaction_fee_amount,fee amt,Fee charged on the transaction<-fee amt,copy,fee amt,0.6853,0.6853,0.2942,True,True,fee amt,True
+total_charge,nominal transaksi|fee amt,transaction amount<-nominal transaksi|fee<-fee amt,expression,nominal transaksi + fee amt,0.9645,0.9645,0.0227,True,True,nominal transaksi|fee amt,True

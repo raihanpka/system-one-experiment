@@ -1,0 +1,32 @@
+output,chosen_input,roles,method,expression,score,p_present,p_none,filled,truth_available,truth_input,field_correct
+policy_number,policy_number,Official policy identifier<-policy_number,copy,policy_number,0.9815,0.9815,0.014,True,True,policy_number,True
+insured_full_name,holder_last_name,given name<-none|family name<-holder_last_name,none,,0.0,0.0,0.9987,False,False,,True
+insured_birth_date,insured_birth_date,Date of birth of the insured<-insured_birth_date,copy,insured_birth_date,0.9976,0.9976,0.0022,True,True,insured_birth_date,True
+insured_birth_year,insured_birth_date,date of birth of the insured<-insured_birth_date,expression,year(insured_birth_date),0.9973,0.9973,0.0026,True,True,insured_birth_date,True
+insured_gender,insured_gender,Gender of the insured<-insured_gender,copy,insured_gender,0.9987,0.9987,0.0003,True,True,insured_gender,True
+insured_city,,City of the insured address<-none,none,,0.0,0.0,0.9897,False,False,,True
+insured_province,insured_province,Province of the insured address<-insured_province,copy,insured_province,0.9965,0.9965,0.002,True,True,insured_province,True
+postal_code,postal_code,Postal code of the insured address<-postal_code,copy,postal_code,0.9984,0.9984,0.0007,True,True,postal_code,True
+insured_address,insured_province|postal_code,city<-none|province<-insured_province|postal code<-postal_code,none,,0.0,0.0,0.9985,False,False,,True
+coverage_start_date,coverage_start_date,Date coverage begins<-coverage_start_date,copy,coverage_start_date,0.9953,0.9953,0.0041,True,True,coverage_start_date,True
+coverage_end_date,,Date coverage ends<-none,none,,0.0,0.0,0.9998,False,False,,True
+coverage_days,coverage_start_date,coverage start<-coverage_start_date|coverage end<-none,none,,0.0,0.0,0.9999,False,False,,True
+sum_insured_amount,,Maximum payout under the policy<-none,none,,0.0,0.0,0.9852,False,False,,True
+currency_code,,Currency of all amounts<-none,none,,0.0,0.0,0.9996,False,False,,True
+gross_premium,base_premium,base premium<-base_premium|tax rate<-none,none,,0.0,0.0,0.9942,False,False,,True
+net_premium_after_discount,base_premium|discount_rate,base premium<-base_premium|discount rate<-discount_rate,expression,base_premium * (1 - discount_rate),0.9996,0.9996,0.0004,True,True,base_premium|discount_rate,True
+claim_number,claim_number,Official claim identifier<-claim_number,copy,claim_number,0.9498,0.9498,0.0453,True,True,claim_number,True
+claim_incident_date,,Date of the insured event<-none,none,,0.0,0.0,0.9996,False,False,,True
+claim_age_days,coverage_start_date,coverage start<-coverage_start_date|the incident<-none,none,,0.0,0.0,0.9978,False,False,,True
+claimed_amount,,Amount requested in the claim<-none,none,,0.0,0.0,0.9746,False,False,,True
+deductible_amount,,Deductible borne by the insured<-none,none,,0.0,0.0,0.9922,False,False,,True
+net_claim_payable,,claimed amount<-none|deductible<-none,none,,0.0,0.0,0.9899,False,False,,True
+claim_paid_amount,,Amount already paid on the claim<-none,none,,0.0,0.0,0.9921,False,False,,True
+claim_paid_ratio,base_premium,paid amount<-none|base premium<-base_premium,none,,0.0,0.0,0.9865,False,False,,True
+claim_status,,"code for claim status in words (approved, rejected, pending)<-none",none,,0.0,0.0,0.7225,False,True,claim_status_code,False
+agent_id,agent_id,Selling agent identifier<-agent_id,copy,agent_id,0.9061,0.9061,0.0869,True,True,agent_id,True
+account_number,account_number,Customer account number<-account_number,copy,account_number,0.9957,0.9957,0.0022,True,True,account_number,True
+transaction_date,,Booking date of the transaction<-none,none,,0.0,0.0,0.9993,False,False,,True
+transaction_amount,transaction_amount,Transaction amount<-transaction_amount,copy,transaction_amount,0.9987,0.9987,0.0006,True,True,transaction_amount,True
+transaction_fee_amount,transaction_fee_amount,Fee charged on the transaction<-transaction_fee_amount,copy,transaction_fee_amount,0.9982,0.9982,0.0011,True,True,transaction_fee_amount,True
+total_charge,transaction_amount|transaction_fee_amount,transaction amount<-transaction_amount|fee<-transaction_fee_amount,expression,transaction_amount + transaction_fee_amount,0.9945,0.9945,0.0049,True,True,transaction_amount|transaction_fee_amount,True

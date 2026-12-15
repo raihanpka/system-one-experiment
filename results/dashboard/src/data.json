@@ -1,0 +1,5967 @@
+{
+ "run": "all-seed42_20261105-141956",
+ "seed": 42,
+ "model": "~liquid/d1-ultra-latest (OpenRouter)",
+ "samples": [
+  {
+   "id": "easy_identical-000",
+   "label": "A",
+   "name": "Identical names"
+  },
+  {
+   "id": "medium_synonym-000",
+   "label": "B",
+   "name": "Synonyms"
+  },
+  {
+   "id": "technical_terms-000",
+   "label": "C",
+   "name": "Technical terms"
+  },
+  {
+   "id": "hardest_noisy-000",
+   "label": "D",
+   "name": "Noisy, hardest"
+  }
+ ],
+ "rows": [
+  {
+   "sample": "easy_identical-000",
+   "field": "account_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9877,
+   "set": [
+    "account_number"
+   ],
+   "truth": [
+    "account_number"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "agent_id",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.975,
+   "set": [
+    "agent_id"
+   ],
+   "truth": [
+    "agent_id"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "claim_age_days",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9897,
+   "set": [
+    "claim_incident_date",
+    "coverage_start_date"
+   ],
+   "truth": [
+    "claim_incident_date",
+    "coverage_start_date"
+   ],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "claim_incident_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9838,
+   "set": [
+    "claim_incident_date"
+   ],
+   "truth": [
+    "claim_incident_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "claim_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.987,
+   "set": [
+    "claim_number"
+   ],
+   "truth": [
+    "claim_number"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "claim_paid_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9829,
+   "set": [
+    "claim_paid_amount"
+   ],
+   "truth": [
+    "claim_paid_amount"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "claim_paid_ratio",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9605,
+   "set": [
+    "base_premium",
+    "claim_paid_amount"
+   ],
+   "truth": [
+    "base_premium",
+    "claim_paid_amount"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "claim_status",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9679,
+   "set": [
+    "claim_status_code"
+   ],
+   "truth": [
+    "claim_status_code"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "claimed_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9407,
+   "set": [
+    "claimed_amount"
+   ],
+   "truth": [
+    "claimed_amount"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "coverage_days",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9945,
+   "set": [
+    "coverage_end_date",
+    "coverage_start_date"
+   ],
+   "truth": [
+    "coverage_end_date",
+    "coverage_start_date"
+   ],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "coverage_end_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9078,
+   "set": [
+    "coverage_end_date"
+   ],
+   "truth": [
+    "coverage_end_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "coverage_start_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9671,
+   "set": [
+    "coverage_start_date"
+   ],
+   "truth": [
+    "coverage_start_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "currency_code",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.1398,
+   "set": [
+    "base_premium"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "deductible_amount",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "claimed_amount"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "gross_premium",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.2896,
+   "set": [
+    "base_premium",
+    "discount_rate"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "insured_address",
+   "available": false,
+   "filled": true,
+   "right": false,
+   "score": 0.7541,
+   "set": [
+    "postal_code",
+    "insured_city"
+   ],
+   "truth": [],
+   "kind": "join"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "insured_birth_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9694,
+   "set": [
+    "insured_birth_date"
+   ],
+   "truth": [
+    "insured_birth_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "insured_birth_year",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9706,
+   "set": [
+    "insured_birth_date"
+   ],
+   "truth": [
+    "insured_birth_date"
+   ],
+   "kind": "year"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "insured_city",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9082,
+   "set": [
+    "insured_city"
+   ],
+   "truth": [
+    "insured_city"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "insured_full_name",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0383,
+   "set": [
+    "holder_first_name",
+    "insured_gender"
+   ],
+   "truth": [],
+   "kind": "join"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "insured_gender",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9711,
+   "set": [
+    "insured_gender"
+   ],
+   "truth": [
+    "insured_gender"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "insured_province",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "insured_city"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "net_claim_payable",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.1856,
+   "set": [
+    "claimed_amount",
+    "claim_paid_amount"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "net_premium_after_discount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9948,
+   "set": [
+    "discount_rate",
+    "base_premium"
+   ],
+   "truth": [
+    "base_premium",
+    "discount_rate"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "policy_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9862,
+   "set": [
+    "policy_number"
+   ],
+   "truth": [
+    "policy_number"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "postal_code",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9706,
+   "set": [
+    "postal_code"
+   ],
+   "truth": [
+    "postal_code"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "sum_insured_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8983,
+   "set": [
+    "sum_insured_amount"
+   ],
+   "truth": [
+    "sum_insured_amount"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "total_charge",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.4776,
+   "set": [
+    "transaction_amount",
+    "base_premium"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "transaction_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8892,
+   "set": [
+    "transaction_amount"
+   ],
+   "truth": [
+    "transaction_amount"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "transaction_date",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "claim_incident_date"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "easy_identical-000",
+   "field": "transaction_fee_amount",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "transaction_amount"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "account_number",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.3176,
+   "set": [
+    "ledger_ref"
+   ],
+   "truth": [
+    "ledger_ref"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "agent_id",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "ledger_ref"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "claim_age_days",
+   "available": false,
+   "filled": true,
+   "right": false,
+   "score": 0.8764,
+   "set": [
+    "posting_date",
+    "effective_date"
+   ],
+   "truth": [],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "claim_incident_date",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "posting_date"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "claim_number",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "contract_ref"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "claim_paid_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.7517,
+   "set": [
+    "settled_sum"
+   ],
+   "truth": [
+    "settled_sum"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "claim_paid_ratio",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.416,
+   "set": [
+    "base_charge",
+    "settled_sum"
+   ],
+   "truth": [
+    "base_charge",
+    "settled_sum"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "claim_status",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9139,
+   "set": [
+    "case_state"
+   ],
+   "truth": [
+    "case_state"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "claimed_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8835,
+   "set": [
+    "requested_payout"
+   ],
+   "truth": [
+    "requested_payout"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "coverage_days",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9573,
+   "set": [
+    "expiry_date",
+    "effective_date"
+   ],
+   "truth": [
+    "effective_date",
+    "expiry_date"
+   ],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "coverage_end_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9191,
+   "set": [
+    "expiry_date"
+   ],
+   "truth": [
+    "expiry_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "coverage_start_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9362,
+   "set": [
+    "effective_date"
+   ],
+   "truth": [
+    "effective_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "currency_code",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.057,
+   "set": [
+    "base_charge"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "deductible_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8815,
+   "set": [
+    "excess"
+   ],
+   "truth": [
+    "excess"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "gross_premium",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8101,
+   "set": [
+    "levy_rate",
+    "base_charge"
+   ],
+   "truth": [
+    "base_charge",
+    "levy_rate"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "insured_address",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.4694,
+   "set": [
+    "zip",
+    "state_region"
+   ],
+   "truth": [],
+   "kind": "join"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "insured_birth_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.968,
+   "set": [
+    "born_on"
+   ],
+   "truth": [
+    "born_on"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "insured_birth_year",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9721,
+   "set": [
+    "born_on"
+   ],
+   "truth": [
+    "born_on"
+   ],
+   "kind": "year"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "insured_city",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "state_region"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "insured_full_name",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9881,
+   "set": [
+    "surname",
+    "given_name"
+   ],
+   "truth": [
+    "given_name",
+    "surname"
+   ],
+   "kind": "join"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "insured_gender",
+   "available": false,
+   "filled": true,
+   "right": false,
+   "score": 0.519,
+   "set": [
+    "given_name"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "insured_province",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.746,
+   "set": [
+    "state_region"
+   ],
+   "truth": [
+    "state_region"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "net_claim_payable",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.4984,
+   "set": [
+    "excess",
+    "requested_payout"
+   ],
+   "truth": [
+    "excess",
+    "requested_payout"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "net_premium_after_discount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9198,
+   "set": [
+    "rebate_rate",
+    "base_charge"
+   ],
+   "truth": [
+    "base_charge",
+    "rebate_rate"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "policy_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8861,
+   "set": [
+    "contract_ref"
+   ],
+   "truth": [
+    "contract_ref"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "postal_code",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9405,
+   "set": [
+    "zip"
+   ],
+   "truth": [
+    "zip"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "sum_insured_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8355,
+   "set": [
+    "cover_limit"
+   ],
+   "truth": [
+    "cover_limit"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "total_charge",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.3692,
+   "set": [
+    "service_charge",
+    "movement_value"
+   ],
+   "truth": [
+    "movement_value",
+    "service_charge"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "transaction_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.5318,
+   "set": [
+    "movement_value"
+   ],
+   "truth": [
+    "movement_value"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "transaction_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8591,
+   "set": [
+    "posting_date"
+   ],
+   "truth": [
+    "posting_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "medium_synonym-000",
+   "field": "transaction_fee_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.5063,
+   "set": [
+    "service_charge"
+   ],
+   "truth": [
+    "service_charge"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "account_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.5143,
+   "set": [
+    "LDG_OWNR_KEY"
+   ],
+   "truth": [
+    "LDG_OWNR_KEY"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "agent_id",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9302,
+   "set": [
+    "SLS_CHNL_KEY"
+   ],
+   "truth": [
+    "SLS_CHNL_KEY"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "claim_age_days",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9498,
+   "set": [
+    "EVT_DT_LOSS",
+    "PERIOD_FROM_X"
+   ],
+   "truth": [
+    "EVT_DT_LOSS",
+    "PERIOD_FROM_X"
+   ],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "claim_incident_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9134,
+   "set": [
+    "EVT_DT_LOSS"
+   ],
+   "truth": [
+    "EVT_DT_LOSS"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "claim_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9336,
+   "set": [
+    "EVT_CASE_KEY"
+   ],
+   "truth": [
+    "EVT_CASE_KEY"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "claim_paid_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8395,
+   "set": [
+    "EVT_AMT_DONE"
+   ],
+   "truth": [
+    "EVT_AMT_DONE"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "claim_paid_ratio",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.3902,
+   "set": [
+    "EVT_AMT_DONE",
+    "MVT_AMT_MAIN"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "claim_status",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9079,
+   "set": [
+    "EVT_PHS_CD"
+   ],
+   "truth": [
+    "EVT_PHS_CD"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "claimed_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8828,
+   "set": [
+    "EVT_AMT_REQ"
+   ],
+   "truth": [
+    "EVT_AMT_REQ"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "coverage_days",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9467,
+   "set": [
+    "PERIOD_TO_X",
+    "PERIOD_FROM_X"
+   ],
+   "truth": [
+    "PERIOD_FROM_X",
+    "PERIOD_TO_X"
+   ],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "coverage_end_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9222,
+   "set": [
+    "PERIOD_TO_X"
+   ],
+   "truth": [
+    "PERIOD_TO_X"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "coverage_start_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9109,
+   "set": [
+    "PERIOD_FROM_X"
+   ],
+   "truth": [
+    "PERIOD_FROM_X"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "currency_code",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9151,
+   "set": [
+    "VAL_UNIT_CD"
+   ],
+   "truth": [
+    "VAL_UNIT_CD"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "deductible_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8549,
+   "set": [
+    "EVT_AMT_SELF"
+   ],
+   "truth": [
+    "EVT_AMT_SELF"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "gross_premium",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.4462,
+   "set": [
+    "CHG_LVY_PCT",
+    "MVT_AMT_MAIN"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "insured_address",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0743,
+   "set": [
+    "OBJ_INFO_ADDR_Z",
+    "LDG_OWNR_KEY"
+   ],
+   "truth": [],
+   "kind": "join"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "insured_birth_date",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0184,
+   "set": [
+    "PRTY_NM_2"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "insured_birth_year",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0247,
+   "set": [
+    "PRTY_NM_2"
+   ],
+   "truth": [],
+   "kind": "year"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "insured_city",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "OBJ_INFO_ADDR_Z"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "insured_full_name",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9669,
+   "set": [
+    "PRTY_NM_1",
+    "PRTY_NM_2"
+   ],
+   "truth": [
+    "PRTY_NM_1",
+    "PRTY_NM_2"
+   ],
+   "kind": "join"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "insured_gender",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.1833,
+   "set": [
+    "PRTY_NM_1"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "insured_province",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "OBJ_INFO_ADDR_Z"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "net_claim_payable",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.5367,
+   "set": [
+    "EVT_AMT_SELF",
+    "EVT_AMT_REQ"
+   ],
+   "truth": [
+    "EVT_AMT_REQ",
+    "EVT_AMT_SELF"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "net_premium_after_discount",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.4338,
+   "set": [
+    "CHG_LVY_PCT",
+    "MVT_AMT_MAIN"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "policy_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.873,
+   "set": [
+    "COV_UNIQ_KEY"
+   ],
+   "truth": [
+    "COV_UNIQ_KEY"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "postal_code",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9068,
+   "set": [
+    "OBJ_INFO_ADDR_Z"
+   ],
+   "truth": [
+    "OBJ_INFO_ADDR_Z"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "sum_insured_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.804,
+   "set": [
+    "LMT_VAL_MAX"
+   ],
+   "truth": [
+    "LMT_VAL_MAX"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "total_charge",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.2049,
+   "set": [
+    "MVT_AMT_SVC",
+    "CHG_LVY_PCT"
+   ],
+   "truth": [
+    "MVT_AMT_MAIN",
+    "MVT_AMT_SVC"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "transaction_amount",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.2831,
+   "set": [
+    "MVT_AMT_MAIN"
+   ],
+   "truth": [
+    "MVT_AMT_MAIN"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "transaction_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8432,
+   "set": [
+    "MVT_DT_POST"
+   ],
+   "truth": [
+    "MVT_DT_POST"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "technical_terms-000",
+   "field": "transaction_fee_amount",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.3932,
+   "set": [
+    "CHG_LVY_PCT"
+   ],
+   "truth": [
+    "MVT_AMT_SVC"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "account_number",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "contractRef"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "agent_id",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9634,
+   "set": [
+    "agent_id"
+   ],
+   "truth": [
+    "agent_id"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "claim_age_days",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.6802,
+   "set": [
+    "polStDt",
+    "premiumReceiptDate"
+   ],
+   "truth": [],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "claim_incident_date",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "premiumReceiptDate"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "claim_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9562,
+   "set": [
+    "claim-number"
+   ],
+   "truth": [
+    "claim-number"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "claim_paid_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9291,
+   "set": [
+    "claim_paid_amount"
+   ],
+   "truth": [
+    "claim_paid_amount"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "claim_paid_ratio",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.2987,
+   "set": [
+    "claim_paid_amount",
+    "CHG_AMT_RAW"
+   ],
+   "truth": [
+    "CHG_AMT_RAW",
+    "claim_paid_amount"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "claim_status",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9384,
+   "set": [
+    "kodeStatusKlaim"
+   ],
+   "truth": [
+    "kodeStatusKlaim"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "claimed_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8727,
+   "set": [
+    "claimed_amount"
+   ],
+   "truth": [
+    "claimed_amount"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "coverage_days",
+   "available": false,
+   "filled": true,
+   "right": false,
+   "score": 0.768,
+   "set": [
+    "polStDt",
+    "premiumReceiptDate"
+   ],
+   "truth": [],
+   "kind": "date_difference"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "coverage_end_date",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "polStDt"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "coverage_start_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8058,
+   "set": [
+    "polStDt"
+   ],
+   "truth": [
+    "polStDt"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "currency_code",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9099,
+   "set": [
+    "moneyUnit"
+   ],
+   "truth": [
+    "moneyUnit"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "deductible_amount",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "claimed_amount"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "gross_premium",
+   "available": true,
+   "filled": false,
+   "right": false,
+   "score": 0.6103,
+   "set": [
+    "premium_tax_rate",
+    "CHG_AMT_RAW"
+   ],
+   "truth": [
+    "CHG_AMT_RAW",
+    "premium_tax_rate"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "insured_address",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.2053,
+   "set": [
+    "cty",
+    "namaBelakang"
+   ],
+   "truth": [],
+   "kind": "join"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "insured_birth_date",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9546,
+   "set": [
+    "insured_birth_date"
+   ],
+   "truth": [
+    "insured_birth_date"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "insured_birth_year",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.971,
+   "set": [
+    "insured_birth_date"
+   ],
+   "truth": [
+    "insured_birth_date"
+   ],
+   "kind": "year"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "insured_city",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8651,
+   "set": [
+    "cty"
+   ],
+   "truth": [
+    "cty"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "insured_full_name",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0101,
+   "set": [
+    "namaBelakang",
+    "insured_birth_date"
+   ],
+   "truth": [],
+   "kind": "join"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "insured_gender",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0784,
+   "set": [
+    "namaBelakang"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "insured_province",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "cty"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "net_claim_payable",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.3802,
+   "set": [
+    "claimed_amount",
+    "CHG_AMT_RAW"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "net_premium_after_discount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8046,
+   "set": [
+    "discount_rate",
+    "CHG_AMT_RAW"
+   ],
+   "truth": [
+    "CHG_AMT_RAW",
+    "discount_rate"
+   ],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "policy_number",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9022,
+   "set": [
+    "contractRef"
+   ],
+   "truth": [
+    "contractRef"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "postal_code",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "cty"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "sum_insured_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.8552,
+   "set": [
+    "coverLimit"
+   ],
+   "truth": [
+    "coverLimit"
+   ],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "total_charge",
+   "available": false,
+   "filled": true,
+   "right": false,
+   "score": 0.8914,
+   "set": [
+    "CHG_AMT_RAW",
+    "transaction-fee-amount"
+   ],
+   "truth": [],
+   "kind": "arithmetic"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "transaction_amount",
+   "available": false,
+   "filled": false,
+   "right": true,
+   "score": 0.0,
+   "set": [
+    "transaction-fee-amount"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "transaction_date",
+   "available": false,
+   "filled": true,
+   "right": false,
+   "score": 0.4222,
+   "set": [
+    "premiumReceiptDate"
+   ],
+   "truth": [],
+   "kind": "copy"
+  },
+  {
+   "sample": "hardest_noisy-000",
+   "field": "transaction_fee_amount",
+   "available": true,
+   "filled": true,
+   "right": true,
+   "score": 0.9312,
+   "set": [
+    "transaction-fee-amount"
+   ],
+   "truth": [
+    "transaction-fee-amount"
+   ],
+   "kind": "copy"
+  }
+ ],
+ "deepeval": [
+  {
+   "run": "Seed 42 (fresh, now)",
+   "source_accuracy": 0.966,
+   "fields_right": 0.871
+  }
+ ],
+ "seeds": [
+  {
+   "name": "Seed 42",
+   "kind": "fresh",
+   "right": 108,
+   "total": 124
+  }
+ ],
+ "column_top1": {
+  "right": 79,
+  "total": 82
+ },
+ "matrix": {
+  "easy_identical-000": {
+   "columns": [
+    "coverage_end_date",
+    "policy_number",
+    "coverage_start_date",
+    "account_number",
+    "claim_incident_date",
+    "postal_code",
+    "insured_gender",
+    "insured_city",
+    "claim_number",
+    "agent_id",
+    "insured_birth_date",
+    "sum_insured_amount",
+    "base_premium",
+    "discount_rate",
+    "holder_first_name",
+    "claim_paid_amount",
+    "claim_status_code",
+    "claimed_amount",
+    "transaction_amount"
+   ],
+   "fields": [
+    "policy_number",
+    "insured_full_name",
+    "insured_birth_date",
+    "insured_birth_year",
+    "insured_gender",
+    "insured_city",
+    "insured_province",
+    "postal_code",
+    "insured_address",
+    "coverage_start_date",
+    "coverage_end_date",
+    "coverage_days",
+    "sum_insured_amount",
+    "currency_code",
+    "gross_premium",
+    "net_premium_after_discount",
+    "claim_number",
+    "claim_incident_date",
+    "claim_age_days",
+    "claimed_amount",
+    "deductible_amount",
+    "net_claim_payable",
+    "claim_paid_amount",
+    "claim_paid_ratio",
+    "claim_status",
+    "agent_id",
+    "account_number",
+    "transaction_date",
+    "transaction_amount",
+    "transaction_fee_amount",
+    "total_charge"
+   ],
+   "scores": [
+    [
+     -7.56,
+     -7.7,
+     -7.85,
+     -8.35,
+     -8.0,
+     -7.7,
+     -7.56,
+     -7.11,
+     -7.51,
+     -5.33,
+     2.92,
+     -3.27,
+     -7.46,
+     -8.52,
+     -8.42,
+     -8.15,
+     -7.8,
+     -7.31,
+     -6.86,
+     -8.0,
+     -8.69,
+     -8.05,
+     -8.1,
+     -8.2,
+     -8.37,
+     -8.25,
+     -10.72,
+     -8.84,
+     -9.51,
+     -10.05,
+     -10.76
+    ],
+    [
+     4.12,
+     -7.77,
+     -8.01,
+     -9.05,
+     -9.1,
+     -8.85,
+     -8.9,
+     -8.61,
+     -8.16,
+     -7.96,
+     -8.31,
+     -7.82,
+     -8.61,
+     -8.8,
+     -9.15,
+     -8.31,
+     -5.99,
+     -8.7,
+     -8.11,
+     -8.36,
+     -8.95,
+     -8.51,
+     -8.61,
+     -8.7,
+     -8.75,
+     -6.68,
+     -5.0,
+     -8.46,
+     -9.2,
+     -9.05,
+     -9.3
+    ],
+    [
+     -7.05,
+     -7.69,
+     -7.0,
+     -8.13,
+     -7.69,
+     -7.49,
+     -7.14,
+     -7.0,
+     -7.19,
+     3.28,
+     -5.66,
+     -4.42,
+     -7.54,
+     -7.98,
+     -8.13,
+     -8.08,
+     -7.89,
+     -7.14,
+     -4.67,
+     -7.69,
+     -8.48,
+     -7.98,
+     -7.74,
+     -8.68,
+     -8.48,
+     -7.74,
+     -9.86,
+     -7.49,
+     -9.47,
+     -9.29,
+     -10.45
+    ],
+    [
+     -6.23,
+     -8.11,
+     -8.5,
+     -9.24,
+     -8.8,
+     -8.9,
+     -8.75,
+     -8.75,
+     -8.6,
+     -8.95,
+     -9.15,
+     -8.95,
+     -8.95,
+     -8.7,
+     -9.15,
+     -8.9,
+     -6.68,
+     -9.22,
+     -8.85,
+     -8.6,
+     -9.74,
+     -8.95,
+     -8.85,
+     -8.75,
+     -9.66,
+     -5.49,
+     4.27,
+     -6.87,
+     -6.48,
+     -8.21,
+     -8.01
+    ],
+    [
+     -7.42,
+     -7.62,
+     -7.42,
+     -7.97,
+     -7.28,
+     -7.82,
+     -7.28,
+     -7.03,
+     -7.62,
+     -6.88,
+     -6.68,
+     -6.29,
+     -7.47,
+     -7.62,
+     -7.92,
+     -7.97,
+     -5.35,
+     2.63,
+     -3.09,
+     -6.58,
+     -7.77,
+     -6.88,
+     -7.37,
+     -7.67,
+     -6.44,
+     -7.82,
+     -9.52,
+     -6.78,
+     -8.68,
+     -9.1,
+     -9.3
+    ],
+    [
+     -7.55,
+     -7.94,
+     -8.24,
+     -8.29,
+     -7.55,
+     -5.67,
+     -6.26,
+     3.06,
+     -3.47,
+     -7.8,
+     -7.75,
+     -7.2,
+     -7.99,
+     -7.94,
+     -7.75,
+     -8.31,
+     -7.75,
+     -8.17,
+     -7.85,
+     -7.6,
+     -7.89,
+     -8.17,
+     -7.89,
+     -7.65,
+     -7.85,
+     -7.85,
+     -9.08,
+     -8.83,
+     -9.05,
+     -9.65,
+     -9.18
+    ],
+    [
+     -8.99,
+     -7.31,
+     -7.07,
+     -5.88,
+     4.96,
+     -8.4,
+     -9.14,
+     -8.99,
+     -8.5,
+     -9.34,
+     -9.44,
+     -8.79,
+     -8.89,
+     -9.44,
+     -10.03,
+     -9.39,
+     -8.74,
+     -8.84,
+     -9.24,
+     -8.79,
+     -9.58,
+     -9.29,
+     -9.68,
+     -9.14,
+     -9.34,
+     -9.14,
+     -11.11,
+     -10.27,
+     -10.92,
+     -10.37,
+     -10.13
+    ],
+    [
+     -8.12,
+     -7.93,
+     -7.98,
+     -8.52,
+     -7.73,
+     3.53,
+     -5.16,
+     -7.33,
+     -4.11,
+     -7.68,
+     -8.12,
+     -7.83,
+     -8.32,
+     -8.52,
+     -8.62,
+     -8.57,
+     -8.52,
+     -8.27,
+     -8.32,
+     -8.08,
+     -8.72,
+     -8.47,
+     -8.32,
+     -8.72,
+     -8.22,
+     -8.27,
+     -10.15,
+     -10.17,
+     -9.95,
+     -10.94,
+     -10.89
+    ],
+    [
+     -6.82,
+     -8.45,
+     -8.25,
+     -9.17,
+     -8.4,
+     -9.12,
+     -8.4,
+     -8.4,
+     -8.55,
+     -8.7,
+     -8.65,
+     -8.35,
+     -8.9,
+     -8.3,
+     -7.86,
+     -8.6,
+     4.59,
+     -7.81,
+     -8.4,
+     -7.76,
+     -8.4,
+     -7.86,
+     -7.66,
+     -8.15,
+     -6.57,
+     -7.86,
+     -6.82,
+     -8.06,
+     -8.75,
+     -9.27,
+     -10.03
+    ],
+    [
+     -7.71,
+     -8.6,
+     -8.6,
+     -9.19,
+     -8.7,
+     -8.85,
+     -8.65,
+     -8.55,
+     -8.4,
+     -8.6,
+     -8.65,
+     -9.04,
+     -9.14,
+     -8.7,
+     -8.8,
+     -8.25,
+     -7.66,
+     -9.09,
+     -8.7,
+     -8.7,
+     -9.19,
+     -8.9,
+     -8.35,
+     -8.06,
+     -8.45,
+     4.61,
+     -5.83,
+     -6.92,
+     -7.61,
+     -8.35,
+     -8.25
+    ],
+    [
+     -6.67,
+     -6.38,
+     2.15,
+     -2.39,
+     -6.18,
+     -7.07,
+     -7.02,
+     -6.67,
+     -7.37,
+     -7.37,
+     -7.51,
+     -6.87,
+     -7.27,
+     -7.61,
+     -7.54,
+     -7.61,
+     -7.61,
+     -7.49,
+     -6.82,
+     -7.22,
+     -8.28,
+     -7.12,
+     -7.49,
+     -7.81,
+     -7.37,
+     -7.71,
+     -11.13,
+     -8.67,
+     -7.46,
+     -7.61,
+     -9.83
+    ],
+    [
+     -7.4,
+     -8.04,
+     -7.64,
+     -8.29,
+     -7.89,
+     -7.89,
+     -7.94,
+     -7.15,
+     -7.5,
+     -7.55,
+     -7.4,
+     -6.06,
+     3.12,
+     -6.36,
+     -7.15,
+     -6.26,
+     -6.95,
+     -7.6,
+     -7.35,
+     -4.17,
+     -6.85,
+     -6.16,
+     -6.01,
+     -7.2,
+     -7.69,
+     -7.45,
+     -8.24,
+     -8.43,
+     -5.37,
+     -8.34,
+     -8.58
+    ],
+    [
+     -5.21,
+     -6.0,
+     -5.7,
+     -5.95,
+     -5.65,
+     -5.55,
+     -5.95,
+     -5.41,
+     -5.6,
+     -5.55,
+     -5.26,
+     -3.81,
+     -4.81,
+     -5.16,
+     0.5,
+     -2.08,
+     -5.46,
+     -5.95,
+     -5.75,
+     -5.36,
+     -5.8,
+     -5.65,
+     -5.16,
+     -1.86,
+     -5.6,
+     -5.85,
+     -7.26,
+     -6.05,
+     -4.26,
+     -5.55,
+     -6.5
+    ],
+    [
+     -7.32,
+     -8.26,
+     -7.72,
+     -8.31,
+     -7.92,
+     -7.97,
+     -8.06,
+     -7.57,
+     -7.52,
+     -7.82,
+     -8.06,
+     -6.14,
+     -7.37,
+     -7.72,
+     -5.59,
+     4.01,
+     -7.62,
+     -7.82,
+     -7.82,
+     -7.67,
+     -8.16,
+     -7.52,
+     -8.31,
+     -7.77,
+     -7.92,
+     -8.01,
+     -8.66,
+     -7.87,
+     -6.68,
+     -7.57,
+     -8.41
+    ],
+    [
+     -5.78,
+     2.86,
+     -5.78,
+     -6.77,
+     -3.79,
+     -6.87,
+     -6.97,
+     -6.87,
+     -6.82,
+     -7.56,
+     -7.21,
+     -6.77,
+     -7.36,
+     -7.71,
+     -7.71,
+     -7.11,
+     -6.87,
+     -6.77,
+     -7.16,
+     -6.77,
+     -7.41,
+     -7.11,
+     -7.21,
+     -7.21,
+     -6.67,
+     -5.93,
+     -6.22,
+     -6.52,
+     -7.71,
+     -8.1,
+     -7.16
+    ],
+    [
+     -6.91,
+     -7.4,
+     -7.1,
+     -7.4,
+     -6.91,
+     -7.2,
+     -7.2,
+     -6.56,
+     -7.4,
+     -7.1,
+     -6.95,
+     -6.95,
+     -6.26,
+     -6.71,
+     -7.2,
+     -7.55,
+     -5.82,
+     -6.81,
+     -6.81,
+     -4.43,
+     -6.02,
+     -5.52,
+     2.32,
+     -3.62,
+     -5.62,
+     -6.91,
+     -7.89,
+     -6.81,
+     -4.03,
+     -6.95,
+     -7.15
+    ],
+    [
+     -8.5,
+     -9.53,
+     -8.94,
+     -9.53,
+     -8.84,
+     -9.29,
+     -9.39,
+     -8.84,
+     -8.55,
+     -8.99,
+     -9.34,
+     -8.45,
+     -9.04,
+     -8.94,
+     -9.14,
+     -8.25,
+     -6.27,
+     -8.55,
+     -8.1,
+     -8.05,
+     -8.79,
+     -7.41,
+     -8.0,
+     -8.15,
+     5.01,
+     -8.35,
+     -11.16,
+     -10.03,
+     -10.62,
+     -11.06,
+     -11.24
+    ],
+    [
+     -7.03,
+     -7.72,
+     -7.62,
+     -7.67,
+     -7.53,
+     -7.18,
+     -7.48,
+     -6.34,
+     -7.58,
+     -7.53,
+     -7.38,
+     -6.79,
+     -5.55,
+     -6.14,
+     -7.08,
+     -7.23,
+     -6.09,
+     -6.83,
+     -6.98,
+     2.04,
+     -5.2,
+     -2.57,
+     -5.7,
+     -6.14,
+     -6.29,
+     -7.23,
+     -8.46,
+     -7.92,
+     -4.8,
+     -7.67,
+     -8.49
+    ],
+    [
+     -6.6,
+     -8.5,
+     -7.53,
+     -8.35,
+     -8.32,
+     -8.62,
+     -8.3,
+     -8.23,
+     -8.18,
+     -8.3,
+     -8.65,
+     -7.83,
+     -6.5,
+     -6.74,
+     -7.78,
+     -8.32,
+     -8.23,
+     -8.4,
+     -8.28,
+     -5.16,
+     -8.94,
+     -8.47,
+     -8.15,
+     -8.08,
+     -8.79,
+     -8.13,
+     -5.01,
+     -5.46,
+     2.48,
+     -4.26,
+     -3.25
+    ]
+   ]
+  },
+  "medium_synonym-000": {
+   "columns": [
+    "settled_sum",
+    "expiry_date",
+    "movement_value",
+    "cover_limit",
+    "zip",
+    "posting_date",
+    "given_name",
+    "service_charge",
+    "ledger_ref",
+    "excess",
+    "born_on",
+    "contract_ref",
+    "levy_rate",
+    "base_charge",
+    "surname",
+    "case_state",
+    "effective_date",
+    "state_region",
+    "requested_payout",
+    "rebate_rate"
+   ],
+   "fields": [
+    "policy_number",
+    "insured_full_name",
+    "insured_birth_date",
+    "insured_birth_year",
+    "insured_gender",
+    "insured_city",
+    "insured_province",
+    "postal_code",
+    "insured_address",
+    "coverage_start_date",
+    "coverage_end_date",
+    "coverage_days",
+    "sum_insured_amount",
+    "currency_code",
+    "gross_premium",
+    "net_premium_after_discount",
+    "claim_number",
+    "claim_incident_date",
+    "claim_age_days",
+    "claimed_amount",
+    "deductible_amount",
+    "net_claim_payable",
+    "claim_paid_amount",
+    "claim_paid_ratio",
+    "claim_status",
+    "agent_id",
+    "account_number",
+    "transaction_date",
+    "transaction_amount",
+    "transaction_fee_amount",
+    "total_charge"
+   ],
+   "scores": [
+    [
+     -6.2,
+     -7.06,
+     -6.15,
+     -6.74,
+     -6.54,
+     -6.34,
+     -6.64,
+     -5.85,
+     -6.99,
+     -6.34,
+     -6.15,
+     -6.34,
+     -3.3,
+     -6.3,
+     -5.8,
+     -6.15,
+     -5.4,
+     -6.1,
+     -6.3,
+     -3.04,
+     -5.5,
+     -3.96,
+     0.38,
+     -3.55,
+     -5.5,
+     -5.95,
+     -4.86,
+     -5.16,
+     -1.57,
+     -5.01,
+     -3.2
+    ],
+    [
+     -7.03,
+     -7.57,
+     -7.67,
+     -8.01,
+     -7.82,
+     -7.57,
+     -7.67,
+     -6.93,
+     -7.67,
+     -4.4,
+     2.68,
+     -3.24,
+     -7.17,
+     -7.96,
+     -8.01,
+     -7.22,
+     -7.52,
+     -7.32,
+     -6.68,
+     -7.52,
+     -8.11,
+     -7.47,
+     -7.67,
+     -7.77,
+     -7.96,
+     -7.47,
+     -9.17,
+     -6.83,
+     -8.48,
+     -8.88,
+     -9.5
+    ],
+    [
+     -6.01,
+     -7.76,
+     -7.14,
+     -7.39,
+     -7.59,
+     -7.54,
+     -7.39,
+     -7.29,
+     -7.34,
+     -7.29,
+     -7.54,
+     -6.8,
+     -4.47,
+     -6.35,
+     -7.19,
+     -6.5,
+     -6.4,
+     -7.34,
+     -6.95,
+     -4.02,
+     -7.39,
+     -5.81,
+     -6.3,
+     -6.65,
+     -7.64,
+     -6.75,
+     -4.52,
+     -5.02,
+     1.93,
+     -4.27,
+     -3.15
+    ],
+    [
+     -6.94,
+     -8.13,
+     -7.58,
+     -7.83,
+     -7.98,
+     -7.78,
+     -7.48,
+     -6.94,
+     -7.53,
+     -7.34,
+     -6.79,
+     -5.7,
+     3.46,
+     -5.66,
+     -6.6,
+     -6.1,
+     -6.89,
+     -7.58,
+     -7.68,
+     -5.46,
+     -7.09,
+     -6.55,
+     -6.6,
+     -7.09,
+     -7.58,
+     -7.44,
+     -8.67,
+     -8.87,
+     -6.94,
+     -8.74,
+     -9.71
+    ],
+    [
+     -7.24,
+     -7.24,
+     -7.68,
+     -7.88,
+     -7.38,
+     -5.01,
+     -5.5,
+     2.5,
+     -2.94,
+     -7.24,
+     -7.09,
+     -6.89,
+     -7.53,
+     -7.78,
+     -7.33,
+     -7.83,
+     -7.04,
+     -7.63,
+     -7.29,
+     -7.19,
+     -7.53,
+     -7.78,
+     -7.78,
+     -7.24,
+     -7.73,
+     -6.89,
+     -8.08,
+     -8.22,
+     -8.5,
+     -9.36,
+     -9.21
+    ],
+    [
+     -6.36,
+     -7.25,
+     -7.05,
+     -7.74,
+     -7.74,
+     -7.59,
+     -7.35,
+     -7.5,
+     -7.35,
+     -4.82,
+     -6.21,
+     -5.86,
+     -7.35,
+     -7.2,
+     -7.59,
+     -7.45,
+     -5.17,
+     -3.37,
+     -4.82,
+     -6.95,
+     -7.74,
+     -6.85,
+     -6.95,
+     -7.25,
+     -6.36,
+     -6.61,
+     -6.21,
+     2.34,
+     -5.12,
+     -5.82,
+     -6.85
+    ],
+    [
+     -6.25,
+     3.29,
+     -6.06,
+     -7.09,
+     -3.97,
+     -7.09,
+     -7.34,
+     -7.54,
+     -7.59,
+     -8.08,
+     -7.89,
+     -7.29,
+     -7.98,
+     -8.5,
+     -8.4,
+     -7.79,
+     -7.64,
+     -7.24,
+     -7.54,
+     -7.54,
+     -7.89,
+     -7.14,
+     -7.74,
+     -8.13,
+     -7.39,
+     -7.05,
+     -7.64,
+     -7.64,
+     -8.55,
+     -8.9,
+     -8.03
+    ],
+    [
+     -5.97,
+     -7.55,
+     -7.06,
+     -6.61,
+     -6.81,
+     -7.18,
+     -7.33,
+     -6.66,
+     -6.46,
+     -6.98,
+     -6.98,
+     -6.51,
+     -6.51,
+     -6.12,
+     -4.78,
+     -5.37,
+     -6.76,
+     -7.13,
+     -7.01,
+     -5.97,
+     -6.51,
+     -6.27,
+     -6.71,
+     -6.07,
+     -6.91,
+     -6.46,
+     -5.23,
+     -5.08,
+     -2.64,
+     1.53,
+     -2.85
+    ],
+    [
+     -4.18,
+     -6.58,
+     -6.88,
+     -7.1,
+     -6.61,
+     -6.61,
+     -6.98,
+     -6.9,
+     -7.13,
+     -6.98,
+     -6.66,
+     -6.78,
+     -7.0,
+     -6.58,
+     -6.51,
+     -6.88,
+     -1.53,
+     -7.13,
+     -7.3,
+     -6.31,
+     -7.15,
+     -6.61,
+     -5.92,
+     -6.53,
+     -6.81,
+     -3.52,
+     0.23,
+     -2.9,
+     -2.43,
+     -4.28,
+     -3.01
+    ],
+    [
+     -6.1,
+     -6.9,
+     -6.5,
+     -7.12,
+     -6.4,
+     -6.3,
+     -6.65,
+     -5.51,
+     -6.25,
+     -6.25,
+     -6.01,
+     -5.01,
+     -3.36,
+     -5.71,
+     -5.51,
+     -4.72,
+     -5.51,
+     -6.15,
+     -4.62,
+     -3.71,
+     0.77,
+     -1.57,
+     -4.91,
+     -5.11,
+     -5.56,
+     -6.15,
+     -7.24,
+     -7.59,
+     -5.41,
+     -6.45,
+     -6.9
+    ],
+    [
+     -6.95,
+     -6.4,
+     1.92,
+     -2.15,
+     -6.16,
+     -7.1,
+     -6.65,
+     -6.45,
+     -7.15,
+     -7.0,
+     -7.15,
+     -6.95,
+     -6.9,
+     -7.15,
+     -7.44,
+     -7.34,
+     -7.44,
+     -7.34,
+     -6.8,
+     -6.85,
+     -8.11,
+     -7.0,
+     -7.39,
+     -7.69,
+     -6.95,
+     -7.61,
+     -10.91,
+     -9.07,
+     -8.03,
+     -7.44,
+     -9.98
+    ],
+    [
+     2.77,
+     -7.02,
+     -7.42,
+     -8.45,
+     -7.71,
+     -7.71,
+     -7.46,
+     -7.71,
+     -7.07,
+     -7.42,
+     -7.32,
+     -7.42,
+     -7.46,
+     -7.56,
+     -7.86,
+     -6.92,
+     -3.59,
+     -7.86,
+     -7.66,
+     -7.61,
+     -7.86,
+     -7.51,
+     -7.56,
+     -7.86,
+     -7.96,
+     -5.04,
+     -4.39,
+     -7.96,
+     -8.48,
+     -8.8,
+     -8.65
+    ],
+    [
+     -4.87,
+     -6.68,
+     -6.14,
+     -5.92,
+     -5.67,
+     -5.87,
+     -6.26,
+     -5.92,
+     -6.21,
+     -6.09,
+     -6.34,
+     -5.37,
+     -6.16,
+     -5.72,
+     -0.59,
+     -3.06,
+     -6.21,
+     -6.43,
+     -6.14,
+     -6.06,
+     -6.68,
+     -6.09,
+     -6.56,
+     -6.48,
+     -6.58,
+     -6.16,
+     -5.67,
+     -5.12,
+     -3.16,
+     -0.88,
+     -1.4
+    ],
+    [
+     -4.5,
+     -5.75,
+     -5.55,
+     -5.5,
+     -5.45,
+     -5.25,
+     -5.5,
+     -5.0,
+     -4.9,
+     -5.15,
+     -5.2,
+     -3.9,
+     -3.29,
+     -4.4,
+     -0.63,
+     -1.5,
+     -5.05,
+     -5.6,
+     -5.4,
+     -3.45,
+     -4.95,
+     -4.75,
+     -4.95,
+     -2.08,
+     -5.15,
+     -4.95,
+     -3.7,
+     -4.35,
+     -2.46,
+     -3.95,
+     -4.1
+    ],
+    [
+     -6.63,
+     3.98,
+     -6.24,
+     -7.18,
+     -6.78,
+     -6.78,
+     -7.57,
+     -7.27,
+     -7.27,
+     -8.16,
+     -7.87,
+     -6.93,
+     -7.72,
+     -8.36,
+     -8.16,
+     -7.57,
+     -7.37,
+     -7.42,
+     -7.22,
+     -7.18,
+     -8.06,
+     -6.88,
+     -7.92,
+     -8.06,
+     -7.37,
+     -7.18,
+     -8.51,
+     -7.82,
+     -8.98,
+     -9.42,
+     -9.57
+    ],
+    [
+     -7.72,
+     -8.7,
+     -8.51,
+     -9.0,
+     -7.96,
+     -7.91,
+     -6.88,
+     -8.01,
+     -7.91,
+     -8.21,
+     -8.36,
+     -7.62,
+     -8.21,
+     -7.86,
+     -8.85,
+     -7.72,
+     -5.59,
+     -8.36,
+     -7.42,
+     -7.72,
+     -8.31,
+     -7.02,
+     -7.32,
+     -7.12,
+     4.2,
+     -7.52,
+     -7.76,
+     -8.31,
+     -8.75,
+     -9.52,
+     -9.25
+    ],
+    [
+     -7.39,
+     -8.13,
+     -7.44,
+     -8.63,
+     -8.08,
+     -7.94,
+     -7.74,
+     -7.2,
+     -7.39,
+     3.24,
+     -4.97,
+     -4.72,
+     -7.24,
+     -7.94,
+     -8.28,
+     -7.74,
+     -7.79,
+     -6.55,
+     -4.92,
+     -7.94,
+     -8.28,
+     -7.64,
+     -7.74,
+     -8.48,
+     -8.48,
+     -7.54,
+     -9.39,
+     -5.51,
+     -9.02,
+     -9.27,
+     -10.65
+    ],
+    [
+     -7.43,
+     -7.13,
+     -7.03,
+     -7.52,
+     -7.13,
+     -4.1,
+     2.62,
+     -5.74,
+     -3.39,
+     -7.03,
+     -7.08,
+     -6.68,
+     -7.23,
+     -7.62,
+     -7.67,
+     -7.28,
+     -7.18,
+     -7.38,
+     -7.18,
+     -6.93,
+     -7.72,
+     -7.52,
+     -7.18,
+     -7.87,
+     -7.23,
+     -7.03,
+     -9.89,
+     -9.84,
+     -9.87,
+     -10.26,
+     -10.78
+    ],
+    [
+     -7.1,
+     -7.69,
+     -7.35,
+     -7.5,
+     -7.4,
+     -7.25,
+     -7.2,
+     -6.51,
+     -7.0,
+     -7.05,
+     -7.05,
+     -6.46,
+     -4.12,
+     -6.75,
+     -7.05,
+     -7.1,
+     -5.52,
+     -6.8,
+     -6.41,
+     2.35,
+     -5.22,
+     -4.02,
+     -4.72,
+     -5.86,
+     -5.52,
+     -6.9,
+     -7.54,
+     -7.99,
+     -4.57,
+     -7.59,
+     -7.79
+    ],
+    [
+     -5.8,
+     -6.54,
+     -6.09,
+     -6.59,
+     -6.04,
+     -6.09,
+     -6.34,
+     -6.14,
+     -5.94,
+     -6.39,
+     -6.24,
+     -4.9,
+     -5.84,
+     -5.5,
+     -3.34,
+     1.68,
+     -6.04,
+     -6.09,
+     -6.24,
+     -5.75,
+     -6.14,
+     -5.7,
+     -6.09,
+     -4.15,
+     -5.45,
+     -5.3,
+     -6.14,
+     -5.6,
+     -3.85,
+     -4.55,
+     -5.05
+    ]
+   ]
+  },
+  "technical_terms-000": {
+   "columns": [
+    "EVT_DT_LOSS",
+    "OBJ_INFO_ADDR_Z",
+    "EVT_CASE_KEY",
+    "PERIOD_FROM_X",
+    "SLS_CHNL_KEY",
+    "COV_UNIQ_KEY",
+    "VAL_UNIT_CD",
+    "PERIOD_TO_X",
+    "LMT_VAL_MAX",
+    "EVT_AMT_REQ",
+    "CHG_LVY_PCT",
+    "LDG_OWNR_KEY",
+    "PRTY_NM_2",
+    "EVT_AMT_DONE",
+    "EVT_PHS_CD",
+    "MVT_AMT_SVC",
+    "PRTY_NM_1",
+    "MVT_AMT_MAIN",
+    "EVT_AMT_SELF",
+    "MVT_DT_POST"
+   ],
+   "fields": [
+    "policy_number",
+    "insured_full_name",
+    "insured_birth_date",
+    "insured_birth_year",
+    "insured_gender",
+    "insured_city",
+    "insured_province",
+    "postal_code",
+    "insured_address",
+    "coverage_start_date",
+    "coverage_end_date",
+    "coverage_days",
+    "sum_insured_amount",
+    "currency_code",
+    "gross_premium",
+    "net_premium_after_discount",
+    "claim_number",
+    "claim_incident_date",
+    "claim_age_days",
+    "claimed_amount",
+    "deductible_amount",
+    "net_claim_payable",
+    "claim_paid_amount",
+    "claim_paid_ratio",
+    "claim_status",
+    "agent_id",
+    "account_number",
+    "transaction_date",
+    "transaction_amount",
+    "transaction_fee_amount",
+    "total_charge"
+   ],
+   "scores": [
+    [
+     -7.62,
+     -7.42,
+     -7.12,
+     -8.43,
+     -7.22,
+     -7.81,
+     -7.52,
+     -7.37,
+     -7.91,
+     -6.97,
+     -6.87,
+     -5.74,
+     -7.32,
+     -7.76,
+     -8.31,
+     -8.21,
+     -5.93,
+     2.73,
+     -3.34,
+     -6.97,
+     -8.31,
+     -7.32,
+     -7.66,
+     -7.91,
+     -7.27,
+     -8.26,
+     -9.02,
+     -4.84,
+     -7.57,
+     -8.68,
+     -8.53
+    ],
+    [
+     -6.31,
+     -6.6,
+     -6.55,
+     -6.55,
+     -6.41,
+     -2.42,
+     -3.77,
+     1.32,
+     -2.74,
+     -6.16,
+     -6.01,
+     -5.96,
+     -6.26,
+     -6.16,
+     -5.81,
+     -6.16,
+     -6.16,
+     -6.6,
+     -6.01,
+     -5.86,
+     -6.26,
+     -6.5,
+     -6.7,
+     -6.31,
+     -6.41,
+     -5.66,
+     -7.71,
+     -7.91,
+     -8.13,
+     -8.85,
+     -8.95
+    ],
+    [
+     -6.14,
+     -8.02,
+     -7.92,
+     -8.47,
+     -7.48,
+     -8.12,
+     -7.73,
+     -7.68,
+     -7.43,
+     -7.78,
+     -7.87,
+     -7.33,
+     -8.12,
+     -7.97,
+     -7.18,
+     -7.97,
+     3.66,
+     -6.14,
+     -7.18,
+     -7.03,
+     -7.73,
+     -6.94,
+     -7.23,
+     -7.28,
+     -5.5,
+     -6.64,
+     -6.19,
+     -6.59,
+     -7.33,
+     -8.32,
+     -8.52
+    ],
+    [
+     -5.59,
+     -6.04,
+     -5.84,
+     -6.44,
+     -6.24,
+     -5.74,
+     -5.69,
+     -5.3,
+     -5.79,
+     0.82,
+     -2.4,
+     -3.75,
+     -5.59,
+     -5.64,
+     -5.84,
+     -5.45,
+     -5.3,
+     -2.88,
+     -4.0,
+     -5.4,
+     -6.09,
+     -5.4,
+     -5.64,
+     -5.79,
+     -5.74,
+     -5.3,
+     -6.24,
+     -3.03,
+     -5.15,
+     -6.53,
+     -7.52
+    ],
+    [
+     -7.33,
+     -7.97,
+     -8.17,
+     -8.93,
+     -7.92,
+     -8.22,
+     -8.02,
+     -8.12,
+     -8.02,
+     -8.12,
+     -8.02,
+     -8.22,
+     -8.71,
+     -8.32,
+     -8.02,
+     -7.63,
+     -7.28,
+     -8.66,
+     -7.58,
+     -8.12,
+     -8.52,
+     -8.02,
+     -7.82,
+     -8.02,
+     -7.92,
+     3.69,
+     -4.56,
+     -6.04,
+     -6.34,
+     -7.33,
+     -7.23
+    ],
+    [
+     3.12,
+     -6.81,
+     -7.3,
+     -8.39,
+     -7.94,
+     -7.84,
+     -7.79,
+     -7.84,
+     -7.25,
+     -6.61,
+     -7.2,
+     -6.95,
+     -7.84,
+     -7.79,
+     -7.74,
+     -6.85,
+     -3.87,
+     -7.79,
+     -7.64,
+     -7.74,
+     -8.19,
+     -7.79,
+     -7.2,
+     -7.74,
+     -7.74,
+     -6.06,
+     -5.12,
+     -8.39,
+     -9.18,
+     -9.18,
+     -9.23
+    ],
+    [
+     -7.24,
+     -8.38,
+     -8.03,
+     -8.23,
+     -7.64,
+     -7.73,
+     -7.78,
+     -7.24,
+     -7.14,
+     -7.73,
+     -7.64,
+     -6.65,
+     -5.76,
+     3.35,
+     -6.94,
+     -7.49,
+     -7.19,
+     -7.54,
+     -7.73,
+     -6.3,
+     -7.29,
+     -7.24,
+     -6.8,
+     -6.94,
+     -6.65,
+     -7.39,
+     -7.39,
+     -6.65,
+     -4.67,
+     -6.3,
+     -7.39
+    ],
+    [
+     -6.76,
+     -7.2,
+     -7.05,
+     -7.35,
+     -7.25,
+     -7.1,
+     -7.15,
+     -6.46,
+     -6.95,
+     -3.62,
+     2.33,
+     -3.37,
+     -6.31,
+     -6.81,
+     -7.1,
+     -6.71,
+     -7.1,
+     -5.96,
+     -6.11,
+     -6.81,
+     -7.6,
+     -6.66,
+     -6.95,
+     -6.41,
+     -6.95,
+     -6.81,
+     -8.41,
+     -6.06,
+     -7.87,
+     -8.51,
+     -9.4
+    ],
+    [
+     -6.56,
+     -7.74,
+     -7.15,
+     -7.4,
+     -7.1,
+     -7.3,
+     -6.95,
+     -6.41,
+     -6.9,
+     -5.67,
+     -5.22,
+     -5.32,
+     2.35,
+     -6.06,
+     -6.21,
+     -5.77,
+     -6.56,
+     -5.96,
+     -6.41,
+     -4.32,
+     -6.31,
+     -5.77,
+     -5.86,
+     -6.61,
+     -6.46,
+     -6.51,
+     -6.46,
+     -5.47,
+     -4.07,
+     -6.01,
+     -6.26
+    ],
+    [
+     -6.5,
+     -6.83,
+     -6.78,
+     -7.25,
+     -6.06,
+     -6.6,
+     -6.8,
+     -6.31,
+     -6.78,
+     -6.83,
+     -6.55,
+     -6.6,
+     -3.92,
+     -6.11,
+     -6.31,
+     -6.46,
+     -5.17,
+     -5.76,
+     -5.91,
+     0.92,
+     -5.42,
+     -4.02,
+     -4.17,
+     -5.56,
+     -5.76,
+     -6.36,
+     -5.71,
+     -5.12,
+     -1.7,
+     -5.07,
+     -4.12
+    ],
+    [
+     -5.57,
+     -6.86,
+     -6.37,
+     -6.02,
+     -6.12,
+     -6.61,
+     -6.59,
+     -5.77,
+     -5.82,
+     -6.79,
+     -6.74,
+     -5.57,
+     -6.14,
+     -5.77,
+     -1.41,
+     -2.59,
+     -6.34,
+     -6.56,
+     -6.39,
+     -6.17,
+     -6.54,
+     -6.02,
+     -6.66,
+     -6.17,
+     -6.54,
+     -6.24,
+     -5.62,
+     -4.93,
+     -3.98,
+     0.21,
+     -2.16
+    ],
+    [
+     -2.26,
+     -4.12,
+     -5.76,
+     -6.18,
+     -5.76,
+     -5.66,
+     -5.96,
+     -5.96,
+     -5.26,
+     -6.15,
+     -5.76,
+     -5.96,
+     -6.06,
+     -6.25,
+     -5.81,
+     -5.61,
+     -2.36,
+     -5.81,
+     -6.18,
+     -5.81,
+     -6.43,
+     -5.96,
+     -5.66,
+     -5.56,
+     -5.81,
+     -1.27,
+     0.03,
+     -5.41,
+     -5.86,
+     -6.25,
+     -5.86
+    ],
+    [
+     -5.26,
+     1.63,
+     -5.41,
+     -6.05,
+     -4.31,
+     -5.31,
+     -5.8,
+     -6.1,
+     -5.85,
+     -6.59,
+     -6.3,
+     -6.3,
+     -6.35,
+     -6.55,
+     -6.5,
+     -5.46,
+     -5.7,
+     -6.05,
+     -5.9,
+     -5.95,
+     -6.25,
+     -6.0,
+     -6.05,
+     -6.3,
+     -5.56,
+     -2.73,
+     -3.91,
+     -6.05,
+     -6.55,
+     -6.59,
+     -6.2
+    ],
+    [
+     -6.19,
+     -6.98,
+     -5.99,
+     -6.79,
+     -5.99,
+     -6.39,
+     -6.39,
+     -6.14,
+     -7.06,
+     -6.19,
+     -6.14,
+     -6.24,
+     -5.1,
+     -6.04,
+     -6.19,
+     -6.49,
+     -4.95,
+     -5.7,
+     -5.75,
+     -2.72,
+     -6.09,
+     -4.16,
+     -1.25,
+     -4.0,
+     -4.85,
+     -5.85,
+     -5.4,
+     -4.95,
+     0.27,
+     -4.56,
+     -3.35
+    ],
+    [
+     -5.27,
+     -5.72,
+     -5.91,
+     -6.41,
+     -4.47,
+     -5.72,
+     -5.17,
+     -5.86,
+     -5.72,
+     -5.37,
+     -5.77,
+     -5.07,
+     -5.72,
+     -5.02,
+     -5.42,
+     -4.57,
+     -3.92,
+     -4.82,
+     -4.82,
+     -5.67,
+     -5.96,
+     -5.07,
+     -5.42,
+     -4.52,
+     1.31,
+     -4.27,
+     -4.22,
+     -4.02,
+     -4.32,
+     -4.92,
+     -4.97
+    ],
+    [
+     -5.2,
+     -6.42,
+     -5.8,
+     -5.99,
+     -6.14,
+     -5.95,
+     -5.9,
+     -5.55,
+     -6.09,
+     -5.95,
+     -5.7,
+     -5.1,
+     -3.09,
+     -4.41,
+     -3.09,
+     -3.75,
+     -5.65,
+     -5.7,
+     -5.25,
+     -2.83,
+     -4.7,
+     -3.95,
+     -4.46,
+     -4.7,
+     -5.95,
+     -5.4,
+     -5.35,
+     -3.85,
+     -0.04,
+     -2.24,
+     -2.13
+    ],
+    [
+     -5.79,
+     2.68,
+     -5.99,
+     -6.63,
+     -4.25,
+     -6.24,
+     -6.83,
+     -6.88,
+     -6.83,
+     -7.27,
+     -7.27,
+     -7.22,
+     -7.42,
+     -7.77,
+     -7.77,
+     -6.53,
+     -6.58,
+     -6.58,
+     -7.03,
+     -6.88,
+     -7.22,
+     -6.98,
+     -7.08,
+     -7.52,
+     -6.53,
+     -4.25,
+     -4.95,
+     -6.63,
+     -7.52,
+     -7.96,
+     -7.27
+    ],
+    [
+     -5.11,
+     -6.72,
+     -5.9,
+     -6.3,
+     -6.44,
+     -6.39,
+     -6.3,
+     -5.9,
+     -6.34,
+     -6.34,
+     -5.95,
+     -5.65,
+     -3.35,
+     -4.16,
+     -2.89,
+     -3.86,
+     -5.95,
+     -6.15,
+     -6.05,
+     -3.15,
+     -5.8,
+     -4.41,
+     -4.96,
+     -5.55,
+     -6.54,
+     -5.75,
+     -4.71,
+     -4.01,
+     0.26,
+     -2.36,
+     -2.3
+    ],
+    [
+     -5.98,
+     -6.63,
+     -6.33,
+     -6.23,
+     -5.69,
+     -5.84,
+     -6.08,
+     -5.69,
+     -6.48,
+     -6.18,
+     -5.98,
+     -5.74,
+     -3.23,
+     -5.69,
+     -5.59,
+     -5.88,
+     -4.64,
+     -5.24,
+     -5.04,
+     -0.69,
+     -3.64,
+     -2.66,
+     -3.74,
+     -4.39,
+     -5.74,
+     -5.79,
+     -5.14,
+     -5.14,
+     -0.62,
+     -3.84,
+     -2.87
+    ],
+    [
+     -5.65,
+     -6.14,
+     -5.85,
+     -6.54,
+     -6.29,
+     -6.29,
+     -5.94,
+     -5.94,
+     -6.44,
+     -3.09,
+     -3.04,
+     -4.15,
+     -5.15,
+     -5.99,
+     -6.34,
+     -5.7,
+     -4.85,
+     -1.25,
+     -3.6,
+     -5.6,
+     -6.39,
+     -5.55,
+     -6.19,
+     -6.19,
+     -5.94,
+     -5.8,
+     -5.75,
+     0.16,
+     -3.35,
+     -5.25,
+     -5.75
+    ]
+   ]
+  },
+  "hardest_noisy-000": {
+   "columns": [
+    "kodeStatusKlaim",
+    "internalRemark",
+    "claimed_amount",
+    "polStDt",
+    "moneyUnit",
+    "CHG_AMT_RAW",
+    "claim-number",
+    "insured_birth_date",
+    "premiumReceiptDate",
+    "claim_paid_amount",
+    "cty",
+    "agentCommissionAmount",
+    "premium_tax_rate",
+    "contractRef",
+    "namaBelakang",
+    "discount_rate",
+    "transaction-fee-amount",
+    "agent_id",
+    "coverLimit"
+   ],
+   "fields": [
+    "policy_number",
+    "insured_full_name",
+    "insured_birth_date",
+    "insured_birth_year",
+    "insured_gender",
+    "insured_city",
+    "insured_province",
+    "postal_code",
+    "insured_address",
+    "coverage_start_date",
+    "coverage_end_date",
+    "coverage_days",
+    "sum_insured_amount",
+    "currency_code",
+    "gross_premium",
+    "net_premium_after_discount",
+    "claim_number",
+    "claim_incident_date",
+    "claim_age_days",
+    "claimed_amount",
+    "deductible_amount",
+    "net_claim_payable",
+    "claim_paid_amount",
+    "claim_paid_ratio",
+    "claim_status",
+    "agent_id",
+    "account_number",
+    "transaction_date",
+    "transaction_amount",
+    "transaction_fee_amount",
+    "total_charge"
+   ],
+   "scores": [
+    [
+     -7.71,
+     -9.34,
+     -9.09,
+     -9.73,
+     -8.84,
+     -9.29,
+     -9.49,
+     -8.84,
+     -8.4,
+     -8.84,
+     -9.34,
+     -8.65,
+     -9.04,
+     -8.5,
+     -9.24,
+     -8.89,
+     -5.93,
+     -8.75,
+     -8.79,
+     -8.2,
+     -8.75,
+     -7.36,
+     -8.0,
+     -7.81,
+     4.83,
+     -7.86,
+     -9.73,
+     -8.79,
+     -8.94,
+     -10.08,
+     -10.23
+    ],
+    [
+     -5.08,
+     -5.38,
+     -5.48,
+     -6.07,
+     -5.68,
+     -5.18,
+     -5.68,
+     -5.58,
+     -4.83,
+     -5.38,
+     -5.58,
+     -5.43,
+     -5.93,
+     -4.08,
+     -5.48,
+     -5.23,
+     -3.68,
+     -5.43,
+     -4.93,
+     -5.13,
+     -5.48,
+     -5.28,
+     -4.88,
+     -3.83,
+     0.71,
+     -3.02,
+     -3.12,
+     -3.43,
+     -4.24,
+     -3.68,
+     -4.93
+    ],
+    [
+     -7.67,
+     -8.31,
+     -8.36,
+     -8.56,
+     -8.07,
+     -7.82,
+     -7.97,
+     -7.18,
+     -7.77,
+     -7.97,
+     -7.92,
+     -7.23,
+     -5.89,
+     -6.88,
+     -7.72,
+     -8.12,
+     -6.24,
+     -7.57,
+     -7.38,
+     2.61,
+     -5.6,
+     -3.45,
+     -5.45,
+     -7.08,
+     -6.88,
+     -7.72,
+     -8.51,
+     -7.82,
+     -4.3,
+     -7.87,
+     -7.97
+    ],
+    [
+     -7.24,
+     -7.98,
+     -7.44,
+     -8.62,
+     -8.18,
+     -8.08,
+     -7.69,
+     -7.24,
+     -7.54,
+     3.34,
+     -4.72,
+     -4.96,
+     -7.54,
+     -7.83,
+     -8.43,
+     -8.18,
+     -7.98,
+     -6.95,
+     -4.96,
+     -8.13,
+     -8.53,
+     -7.69,
+     -7.74,
+     -8.57,
+     -8.33,
+     -7.54,
+     -9.27,
+     -6.2,
+     -9.02,
+     -9.17,
+     -10.62
+    ],
+    [
+     -7.86,
+     -9.1,
+     -8.56,
+     -9.05,
+     -8.46,
+     -8.65,
+     -8.51,
+     -8.21,
+     -7.91,
+     -8.46,
+     -8.21,
+     -8.01,
+     -6.53,
+     4.13,
+     -8.06,
+     -8.36,
+     -7.77,
+     -8.21,
+     -8.36,
+     -7.37,
+     -8.11,
+     -7.77,
+     -7.47,
+     -7.07,
+     -7.37,
+     -8.06,
+     -8.46,
+     -7.42,
+     -5.39,
+     -7.32,
+     -8.01
+    ],
+    [
+     -5.63,
+     -7.07,
+     -6.42,
+     -6.67,
+     -6.77,
+     -6.72,
+     -6.57,
+     -6.47,
+     -7.02,
+     -6.87,
+     -6.77,
+     -6.52,
+     -5.33,
+     -4.99,
+     -4.34,
+     -4.64,
+     -6.03,
+     -6.57,
+     -6.42,
+     -3.63,
+     -6.37,
+     -4.99,
+     -5.63,
+     -5.28,
+     -7.02,
+     -6.27,
+     -4.59,
+     -5.04,
+     1.24,
+     -2.97,
+     -2.81
+    ],
+    [
+     -6.48,
+     -8.85,
+     -8.45,
+     -9.59,
+     -8.5,
+     -9.14,
+     -8.55,
+     -8.55,
+     -8.5,
+     -8.6,
+     -8.65,
+     -8.5,
+     -8.9,
+     -8.8,
+     -8.01,
+     -9.05,
+     4.4,
+     -8.26,
+     -8.95,
+     -7.27,
+     -8.45,
+     -8.06,
+     -7.47,
+     -8.55,
+     -6.87,
+     -7.52,
+     -5.74,
+     -7.71,
+     -8.4,
+     -9.32,
+     -9.39
+    ],
+    [
+     -6.6,
+     -6.25,
+     1.97,
+     -2.2,
+     -6.0,
+     -6.79,
+     -6.74,
+     -6.74,
+     -7.09,
+     -7.34,
+     -7.29,
+     -6.6,
+     -7.14,
+     -7.39,
+     -7.44,
+     -7.51,
+     -7.58,
+     -7.39,
+     -6.99,
+     -7.04,
+     -8.0,
+     -7.24,
+     -7.56,
+     -7.93,
+     -7.24,
+     -7.66,
+     -10.67,
+     -9.02,
+     -8.13,
+     -7.78,
+     -9.95
+    ],
+    [
+     -5.9,
+     -6.79,
+     -6.49,
+     -6.94,
+     -6.99,
+     -6.79,
+     -6.79,
+     -6.49,
+     -6.49,
+     -2.62,
+     -4.61,
+     -5.2,
+     -6.34,
+     -6.29,
+     -5.3,
+     -5.3,
+     -5.85,
+     -4.11,
+     -5.55,
+     -6.74,
+     -7.08,
+     -6.39,
+     -6.59,
+     -5.25,
+     -6.64,
+     -6.05,
+     -4.01,
+     1.39,
+     -3.65,
+     -5.0,
+     -5.5
+    ],
+    [
+     -7.19,
+     -7.59,
+     -7.34,
+     -7.88,
+     -7.14,
+     -7.54,
+     -7.19,
+     -6.7,
+     -7.64,
+     -7.24,
+     -7.14,
+     -7.09,
+     -5.86,
+     -6.95,
+     -7.39,
+     -7.93,
+     -6.3,
+     -7.19,
+     -7.14,
+     -4.97,
+     -5.96,
+     -5.76,
+     2.42,
+     -3.41,
+     -6.5,
+     -7.24,
+     -7.84,
+     -6.5,
+     -4.22,
+     -6.9,
+     -7.04
+    ],
+    [
+     -8.05,
+     -7.65,
+     -7.45,
+     -8.34,
+     -7.75,
+     2.97,
+     -4.63,
+     -6.47,
+     -3.53,
+     -7.26,
+     -7.55,
+     -7.7,
+     -8.24,
+     -8.05,
+     -8.0,
+     -7.95,
+     -8.15,
+     -7.7,
+     -7.8,
+     -7.5,
+     -8.49,
+     -7.75,
+     -8.0,
+     -8.39,
+     -7.75,
+     -7.4,
+     -10.39,
+     -10.24,
+     -9.87,
+     -10.86,
+     -11.01
+    ],
+    [
+     -5.78,
+     -6.97,
+     -6.74,
+     -6.52,
+     -6.64,
+     -6.59,
+     -6.52,
+     -6.32,
+     -6.22,
+     -6.55,
+     -6.27,
+     -6.13,
+     -5.23,
+     -5.38,
+     -5.03,
+     -3.84,
+     -5.83,
+     -6.59,
+     -6.47,
+     -5.58,
+     -6.72,
+     -5.98,
+     -5.38,
+     -4.69,
+     -6.08,
+     -2.55,
+     -4.84,
+     -4.64,
+     -1.95,
+     0.71,
+     -3.53
+    ],
+    [
+     -6.94,
+     -8.32,
+     -7.38,
+     -8.03,
+     -7.43,
+     -7.58,
+     -7.38,
+     -7.04,
+     -6.94,
+     -6.84,
+     -6.99,
+     -5.55,
+     -6.35,
+     -6.05,
+     3.53,
+     -5.75,
+     -7.14,
+     -7.78,
+     -7.73,
+     -7.28,
+     -7.63,
+     -7.78,
+     -7.73,
+     -7.24,
+     -7.78,
+     -7.58,
+     -8.32,
+     -7.63,
+     -6.74,
+     -6.89,
+     -6.54
+    ],
+    [
+     3.25,
+     -7.39,
+     -7.84,
+     -8.92,
+     -8.43,
+     -8.03,
+     -8.13,
+     -7.99,
+     -7.79,
+     -7.44,
+     -8.08,
+     -8.03,
+     -8.13,
+     -8.18,
+     -8.68,
+     -7.64,
+     -4.27,
+     -8.18,
+     -8.38,
+     -8.43,
+     -8.53,
+     -8.18,
+     -7.99,
+     -8.08,
+     -8.23,
+     -5.32,
+     -4.52,
+     -8.13,
+     -9.02,
+     -8.97,
+     -9.15
+    ],
+    [
+     -5.76,
+     3.18,
+     -5.66,
+     -6.65,
+     -5.47,
+     -6.06,
+     -6.56,
+     -6.7,
+     -6.8,
+     -7.44,
+     -7.1,
+     -6.06,
+     -7.05,
+     -7.44,
+     -7.35,
+     -6.85,
+     -6.7,
+     -6.51,
+     -6.9,
+     -6.46,
+     -7.44,
+     -6.7,
+     -7.15,
+     -7.44,
+     -6.95,
+     -5.81,
+     -7.1,
+     -7.05,
+     -8.14,
+     -8.33,
+     -8.06
+    ],
+    [
+     -8.2,
+     -9.09,
+     -8.6,
+     -9.34,
+     -8.4,
+     -8.7,
+     -8.89,
+     -8.1,
+     -8.25,
+     -8.65,
+     -8.7,
+     -6.77,
+     -7.86,
+     -8.1,
+     -6.38,
+     4.68,
+     -8.35,
+     -8.75,
+     -8.6,
+     -8.25,
+     -8.65,
+     -8.1,
+     -8.75,
+     -7.86,
+     -8.45,
+     -7.91,
+     -8.94,
+     -8.4,
+     -7.51,
+     -8.55,
+     -9.54
+    ],
+    [
+     -7.25,
+     -9.4,
+     -8.9,
+     -7.89,
+     -8.83,
+     -9.18,
+     -9.47,
+     -9.08,
+     -8.8,
+     -9.22,
+     -9.5,
+     -8.95,
+     -8.88,
+     -7.64,
+     -9.52,
+     -9.52,
+     -8.83,
+     -9.25,
+     -9.4,
+     -8.39,
+     -9.47,
+     -8.9,
+     -8.88,
+     -9.08,
+     -9.37,
+     -8.63,
+     -7.15,
+     -6.31,
+     -4.07,
+     3.13,
+     -3.97
+    ],
+    [
+     -7.03,
+     -7.96,
+     -8.01,
+     -8.7,
+     -8.01,
+     -8.46,
+     -7.96,
+     -7.96,
+     -7.87,
+     -8.21,
+     -8.01,
+     -8.51,
+     -8.85,
+     -8.21,
+     -8.41,
+     -7.57,
+     -7.32,
+     -8.8,
+     -8.41,
+     -8.31,
+     -8.8,
+     -8.51,
+     -8.06,
+     -7.72,
+     -7.91,
+     4.08,
+     -5.34,
+     -6.73,
+     -6.63,
+     -7.22,
+     -7.52
+    ],
+    [
+     -7.14,
+     -8.12,
+     -7.98,
+     -8.37,
+     -7.98,
+     -8.12,
+     -7.88,
+     -7.38,
+     -7.73,
+     -7.48,
+     -6.84,
+     -5.85,
+     3.52,
+     -6.2,
+     -7.04,
+     -6.64,
+     -7.09,
+     -7.73,
+     -7.48,
+     -5.01,
+     -7.53,
+     -6.64,
+     -6.4,
+     -6.94,
+     -7.48,
+     -7.53,
+     -8.47,
+     -8.62,
+     -6.35,
+     -8.72,
+     -9.33
+    ]
+   ]
+  }
+ },
+ "model_stats": {
+  "per_sample": [
+   {
+    "sample": "easy_identical-000",
+    "questions": 19,
+    "tokens": 6258,
+    "seconds": 20.0,
+    "columns": 19,
+    "fields": 31
+   },
+   {
+    "sample": "medium_synonym-000",
+    "questions": 20,
+    "tokens": 6568,
+    "seconds": 20.5,
+    "columns": 20,
+    "fields": 31
+   },
+   {
+    "sample": "technical_terms-000",
+    "questions": 20,
+    "tokens": 6646,
+    "seconds": 18.8,
+    "columns": 20,
+    "fields": 31
+   },
+   {
+    "sample": "hardest_noisy-000",
+    "questions": 19,
+    "tokens": 6236,
+    "seconds": 19.5,
+    "columns": 19,
+    "fields": 31
+   }
+  ],
+  "questions": 78,
+  "tokens": 25708,
+  "seconds": 78.8
+ },
+ "kinds": {
+  "policy_number": "copy",
+  "insured_full_name": "join",
+  "insured_birth_date": "copy",
+  "insured_birth_year": "year",
+  "insured_gender": "copy",
+  "insured_city": "copy",
+  "insured_province": "copy",
+  "postal_code": "copy",
+  "insured_address": "join",
+  "coverage_start_date": "copy",
+  "coverage_end_date": "copy",
+  "coverage_days": "date_difference",
+  "sum_insured_amount": "copy",
+  "currency_code": "copy",
+  "gross_premium": "arithmetic",
+  "net_premium_after_discount": "arithmetic",
+  "claim_number": "copy",
+  "claim_incident_date": "copy",
+  "claim_age_days": "date_difference",
+  "claimed_amount": "copy",
+  "deductible_amount": "copy",
+  "net_claim_payable": "arithmetic",
+  "claim_paid_amount": "copy",
+  "claim_paid_ratio": "arithmetic",
+  "claim_status": "lookup",
+  "agent_id": "copy",
+  "account_number": "copy",
+  "transaction_date": "copy",
+  "transaction_amount": "copy",
+  "transaction_fee_amount": "copy",
+  "total_charge": "arithmetic"
+ },
+ "meta": {
+  "model": "~liquid/d1-ultra-latest",
+  "backend": "openrouter",
+  "seed": 42,
+  "split": "custom",
+  "updated": "2026-11-05T14:25:21"
+ },
+ "failures": [
+  {
+   "sample": "A",
+   "sample_name": "easy_identical-000",
+   "field": "insured_address",
+   "type": "filled",
+   "kind": "join",
+   "rule": "No input column for this field",
+   "sources": [
+    "insured_city",
+    "insured_province",
+    "postal_code"
+   ],
+   "inputs": {},
+   "expected": "(empty)",
+   "model": "Jakarta, 13290",
+   "model_expr": "concat(insured_city, \", \", postal_code)",
+   "score": 0.7541,
+   "set": [
+    "postal_code",
+    "insured_city"
+   ],
+   "calc": null,
+   "set_ok": null
+  },
+  {
+   "sample": "B",
+   "sample_name": "medium_synonym-000",
+   "field": "account_number",
+   "type": "empty",
+   "kind": "copy",
+   "rule": "ledger_ref",
+   "sources": [
+    "ledger_ref"
+   ],
+   "inputs": {
+    "ledger_ref": "2649644774"
+   },
+   "expected": "2649644774",
+   "model": "(empty)",
+   "model_expr": "ledger_ref",
+   "score": 0.3176,
+   "set": [
+    "ledger_ref"
+   ],
+   "calc": null,
+   "set_ok": true
+  },
+  {
+   "sample": "B",
+   "sample_name": "medium_synonym-000",
+   "field": "claim_age_days",
+   "type": "filled",
+   "kind": "date_difference",
+   "rule": "No input column for this field",
+   "sources": [
+    "claim_incident_date",
+    "effective_date"
+   ],
+   "inputs": {},
+   "expected": "(empty)",
+   "model": "285",
+   "model_expr": "days_between(effective_date, posting_date)",
+   "score": 0.8764,
+   "set": [
+    "posting_date",
+    "effective_date"
+   ],
+   "calc": null,
+   "set_ok": null
+  },
+  {
+   "sample": "B",
+   "sample_name": "medium_synonym-000",
+   "field": "claim_paid_ratio",
+   "type": "empty",
+   "kind": "arithmetic",
+   "rule": "settled_sum / base_charge",
+   "sources": [
+    "base_charge",
+    "settled_sum"
+   ],
+   "inputs": {
+    "base_charge": 4539909,
+    "settled_sum": 55002659
+   },
+   "expected": 12.115365968789241,
+   "model": "(empty)",
+   "model_expr": "settled_sum / base_charge",
+   "score": 0.416,
+   "set": [
+    "base_charge",
+    "settled_sum"
+   ],
+   "calc": {
+    "shown": "55,002,659 / 4,539,909 = 12.12",
+    "value": 12.115365968789241
+   },
+   "set_ok": true
+  },
+  {
+   "sample": "B",
+   "sample_name": "medium_synonym-000",
+   "field": "insured_gender",
+   "type": "filled",
+   "kind": "copy",
+   "rule": "No input column for this field",
+   "sources": [
+    "insured_gender"
+   ],
+   "inputs": {},
+   "expected": "(empty)",
+   "model": "Agus",
+   "model_expr": "given_name",
+   "score": 0.519,
+   "set": [
+    "given_name"
+   ],
+   "calc": null,
+   "set_ok": null
+  },
+  {
+   "sample": "B",
+   "sample_name": "medium_synonym-000",
+   "field": "net_claim_payable",
+   "type": "empty",
+   "kind": "arithmetic",
+   "rule": "requested_payout - excess",
+   "sources": [
+    "requested_payout",
+    "excess"
+   ],
+   "inputs": {
+    "requested_payout": 17181030,
+    "excess": 864000
+   },
+   "expected": 16317030,
+   "model": "(empty)",
+   "model_expr": "requested_payout - excess",
+   "score": 0.4984,
+   "set": [
+    "excess",
+    "requested_payout"
+   ],
+   "calc": {
+    "shown": "17,181,030 - 864,000 = 16,317,030",
+    "value": 16317030.0
+   },
+   "set_ok": true
+  },
+  {
+   "sample": "B",
+   "sample_name": "medium_synonym-000",
+   "field": "total_charge",
+   "type": "empty",
+   "kind": "arithmetic",
+   "rule": "movement_value + service_charge",
+   "sources": [
+    "movement_value",
+    "service_charge"
+   ],
+   "inputs": {
+    "movement_value": 34209692,
+    "service_charge": 25225
+   },
+   "expected": 34234917,
+   "model": "(empty)",
+   "model_expr": "service_charge + movement_value",
+   "score": 0.3692,
+   "set": [
+    "service_charge",
+    "movement_value"
+   ],
+   "calc": {
+    "shown": "34,209,692 + 25,225 = 34,234,917",
+    "value": 34234917.0
+   },
+   "set_ok": true
+  },
+  {
+   "sample": "C",
+   "sample_name": "technical_terms-000",
+   "field": "net_claim_payable",
+   "type": "empty",
+   "kind": "arithmetic",
+   "rule": "EVT_AMT_REQ - EVT_AMT_SELF",
+   "sources": [
+    "EVT_AMT_REQ",
+    "EVT_AMT_SELF"
+   ],
+   "inputs": {
+    "EVT_AMT_REQ": 9974038,
+    "EVT_AMT_SELF": 181000
+   },
+   "expected": 9793038,
+   "model": "(empty)",
+   "model_expr": "EVT_AMT_REQ - EVT_AMT_SELF",
+   "score": 0.5367,
+   "set": [
+    "EVT_AMT_SELF",
+    "EVT_AMT_REQ"
+   ],
+   "calc": {
+    "shown": "9,974,038 - 181,000 = 9,793,038",
+    "value": 9793038.0
+   },
+   "set_ok": true
+  },
+  {
+   "sample": "C",
+   "sample_name": "technical_terms-000",
+   "field": "total_charge",
+   "type": "empty",
+   "kind": "arithmetic",
+   "rule": "MVT_AMT_MAIN + MVT_AMT_SVC",
+   "sources": [
+    "MVT_AMT_MAIN",
+    "MVT_AMT_SVC"
+   ],
+   "inputs": {
+    "MVT_AMT_MAIN": 34321855,
+    "MVT_AMT_SVC": 39431
+   },
+   "expected": 34361286,
+   "model": "(empty)",
+   "model_expr": "MVT_AMT_SVC * (1 + CHG_LVY_PCT)",
+   "score": 0.2049,
+   "set": [
+    "MVT_AMT_SVC",
+    "CHG_LVY_PCT"
+   ],
+   "calc": {
+    "shown": "34,321,855 + 39,431 = 34,361,286",
+    "value": 34361286.0
+   },
+   "set_ok": false
+  },
+  {
+   "sample": "C",
+   "sample_name": "technical_terms-000",
+   "field": "transaction_amount",
+   "type": "empty",
+   "kind": "copy",
+   "rule": "MVT_AMT_MAIN",
+   "sources": [
+    "MVT_AMT_MAIN"
+   ],
+   "inputs": {
+    "MVT_AMT_MAIN": 34321855
+   },
+   "expected": 34321855,
+   "model": "(empty)",
+   "model_expr": "MVT_AMT_MAIN",
+   "score": 0.2831,
+   "set": [
+    "MVT_AMT_MAIN"
+   ],
+   "calc": null,
+   "set_ok": true
+  },
+  {
+   "sample": "C",
+   "sample_name": "technical_terms-000",
+   "field": "transaction_fee_amount",
+   "type": "empty",
+   "kind": "copy",
+   "rule": "MVT_AMT_SVC",
+   "sources": [
+    "MVT_AMT_SVC"
+   ],
+   "inputs": {
+    "MVT_AMT_SVC": 39431
+   },
+   "expected": 39431,
+   "model": "(empty)",
+   "model_expr": "CHG_LVY_PCT",
+   "score": 0.3932,
+   "set": [
+    "CHG_LVY_PCT"
+   ],
+   "calc": null,
+   "set_ok": false
+  },
+  {
+   "sample": "D",
+   "sample_name": "hardest_noisy-000",
+   "field": "claim_paid_ratio",
+   "type": "empty",
+   "kind": "arithmetic",
+   "rule": "claim_paid_amount / CHG_AMT_RAW",
+   "sources": [
+    "CHG_AMT_RAW",
+    "claim_paid_amount"
+   ],
+   "inputs": {
+    "CHG_AMT_RAW": 9354623,
+    "claim_paid_amount": 66531567
+   },
+   "expected": 7.112159089682182,
+   "model": "(empty)",
+   "model_expr": "claim_paid_amount / CHG_AMT_RAW",
+   "score": 0.2987,
+   "set": [
+    "claim_paid_amount",
+    "CHG_AMT_RAW"
+   ],
+   "calc": {
+    "shown": "66,531,567 / 9,354,623 = 7.11",
+    "value": 7.112159089682182
+   },
+   "set_ok": true
+  },
+  {
+   "sample": "D",
+   "sample_name": "hardest_noisy-000",
+   "field": "coverage_days",
+   "type": "filled",
+   "kind": "date_difference",
+   "rule": "No input column for this field",
+   "sources": [
+    "coverage_end_date",
+    "polStDt"
+   ],
+   "inputs": {},
+   "expected": "(empty)",
+   "model": "243",
+   "model_expr": "days_between(polStDt, premiumReceiptDate)",
+   "score": 0.768,
+   "set": [
+    "polStDt",
+    "premiumReceiptDate"
+   ],
+   "calc": null,
+   "set_ok": null
+  },
+  {
+   "sample": "D",
+   "sample_name": "hardest_noisy-000",
+   "field": "gross_premium",
+   "type": "empty",
+   "kind": "arithmetic",
+   "rule": "CHG_AMT_RAW * (1 + premium_tax_rate)",
+   "sources": [
+    "CHG_AMT_RAW",
+    "premium_tax_rate"
+   ],
+   "inputs": {
+    "CHG_AMT_RAW": 9354623,
+    "premium_tax_rate": 0.16
+   },
+   "expected": 10851362.68,
+   "model": "(empty)",
+   "model_expr": "CHG_AMT_RAW * (1 + premium_tax_rate)",
+   "score": 0.6103,
+   "set": [
+    "premium_tax_rate",
+    "CHG_AMT_RAW"
+   ],
+   "calc": {
+    "shown": "9,354,623 × (1 + 0.16) = 10,851,362.68",
+    "value": 10851362.68
+   },
+   "set_ok": true
+  },
+  {
+   "sample": "D",
+   "sample_name": "hardest_noisy-000",
+   "field": "total_charge",
+   "type": "filled",
+   "kind": "arithmetic",
+   "rule": "No input column for this field",
+   "sources": [
+    "transaction_amount",
+    "transaction-fee-amount"
+   ],
+   "inputs": {},
+   "expected": "(empty)",
+   "model": "9399005",
+   "model_expr": "CHG_AMT_RAW + transaction-fee-amount",
+   "score": 0.8914,
+   "set": [
+    "CHG_AMT_RAW",
+    "transaction-fee-amount"
+   ],
+   "calc": null,
+   "set_ok": null
+  },
+  {
+   "sample": "D",
+   "sample_name": "hardest_noisy-000",
+   "field": "transaction_date",
+   "type": "filled",
+   "kind": "copy",
+   "rule": "No input column for this field",
+   "sources": [
+    "transaction_date"
+   ],
+   "inputs": {},
+   "expected": "(empty)",
+   "model": "2024-12-15",
+   "model_expr": "premiumReceiptDate",
+   "score": 0.4222,
+   "set": [
+    "premiumReceiptDate"
+   ],
+   "calc": null,
+   "set_ok": null
+  }
+ ],
+ "columns": {
+  "easy_identical-000": [
+   {
+    "name": "coverage_end_date",
+    "means": "coverage_end_date",
+    "decoy": false,
+    "values": [
+     "2026-07-30",
+     "2026-11-06",
+     "2026-01-11"
+    ]
+   },
+   {
+    "name": "policy_number",
+    "means": "policy_number",
+    "decoy": false,
+    "values": [
+     "POL-14852951",
+     "POL-77525267",
+     "POL-90887785"
+    ]
+   },
+   {
+    "name": "coverage_start_date",
+    "means": "coverage_start_date",
+    "decoy": false,
+    "values": [
+     "2024-07-20",
+     "2024-04-26",
+     "2024-07-03"
+    ]
+   },
+   {
+    "name": "account_number",
+    "means": "account_number",
+    "decoy": false,
+    "values": [
+     "9939536004",
+     "4547325732",
+     "8510998872"
+    ]
+   },
+   {
+    "name": "claim_incident_date",
+    "means": "claim_incident_date",
+    "decoy": false,
+    "values": [
+     "2025-05-28",
+     "2025-01-06",
+     "2025-03-13"
+    ]
+   },
+   {
+    "name": "postal_code",
+    "means": "postal_code",
+    "decoy": false,
+    "values": [
+     "13290",
+     "17461",
+     "10360"
+    ]
+   },
+   {
+    "name": "insured_gender",
+    "means": "insured_gender",
+    "decoy": false,
+    "values": [
+     "M",
+     "M",
+     "F"
+    ]
+   },
+   {
+    "name": "insured_city",
+    "means": "insured_city",
+    "decoy": false,
+    "values": [
+     "Jakarta",
+     "Surabaya",
+     "Medan"
+    ]
+   },
+   {
+    "name": "claim_number",
+    "means": "claim_number",
+    "decoy": false,
+    "values": [
+     "CLM-5627725",
+     "CLM-3903501",
+     "CLM-1582428"
+    ]
+   },
+   {
+    "name": "agent_id",
+    "means": "agent_id",
+    "decoy": false,
+    "values": [
+     "AGT96775",
+     "AGT25767",
+     "AGT82069"
+    ]
+   },
+   {
+    "name": "insured_birth_date",
+    "means": "insured_birth_date",
+    "decoy": false,
+    "values": [
+     "2001-05-24",
+     "1970-12-18",
+     "1988-09-16"
+    ]
+   },
+   {
+    "name": "sum_insured_amount",
+    "means": "sum_insured_amount",
+    "decoy": false,
+    "values": [
+     "934969000",
+     "1370749000",
+     "1662752000"
+    ]
+   },
+   {
+    "name": "base_premium",
+    "means": "base_premium",
+    "decoy": false,
+    "values": [
+     "13638860",
+     "4827844",
+     "14360808"
+    ]
+   },
+   {
+    "name": "discount_rate",
+    "means": "discount_rate",
+    "decoy": false,
+    "values": [
+     "0.04",
+     "0.21",
+     "0.09"
+    ]
+   },
+   {
+    "name": "holder_first_name",
+    "means": "holder_first_name",
+    "decoy": false,
+    "values": [
+     "Dewi",
+     "Maya",
+     "Dewi"
+    ]
+   },
+   {
+    "name": "claim_paid_amount",
+    "means": "claim_paid_amount",
+    "decoy": false,
+    "values": [
+     "2445931",
+     "86503451",
+     "80874448"
+    ]
+   },
+   {
+    "name": "claim_status_code",
+    "means": "claim_status_code",
+    "decoy": false,
+    "values": [
+     "P",
+     "P",
+     "P"
+    ]
+   },
+   {
+    "name": "claimed_amount",
+    "means": "claimed_amount",
+    "decoy": false,
+    "values": [
+     "92409072",
+     "26481646",
+     "13048434"
+    ]
+   },
+   {
+    "name": "transaction_amount",
+    "means": "transaction_amount",
+    "decoy": false,
+    "values": [
+     "14134542",
+     "11517064",
+     "1464949"
+    ]
+   }
+  ],
+  "medium_synonym-000": [
+   {
+    "name": "settled_sum",
+    "means": "claim_paid_amount",
+    "decoy": false,
+    "values": [
+     "55002659",
+     "35013488",
+     "17889651"
+    ]
+   },
+   {
+    "name": "expiry_date",
+    "means": "coverage_end_date",
+    "decoy": false,
+    "values": [
+     "2026-08-22",
+     "2026-03-17",
+     "2025-09-22"
+    ]
+   },
+   {
+    "name": "movement_value",
+    "means": "transaction_amount",
+    "decoy": false,
+    "values": [
+     "34209692",
+     "18328752",
+     "16051452"
+    ]
+   },
+   {
+    "name": "cover_limit",
+    "means": "sum_insured_amount",
+    "decoy": false,
+    "values": [
+     "1658203000",
+     "1196409000",
+     "1172293000"
+    ]
+   },
+   {
+    "name": "zip",
+    "means": "postal_code",
+    "decoy": false,
+    "values": [
+     "30669",
+     "85173",
+     "17315"
+    ]
+   },
+   {
+    "name": "posting_date",
+    "means": "transaction_date",
+    "decoy": false,
+    "values": [
+     "2025-04-22",
+     "2025-12-17",
+     "2025-07-11"
+    ]
+   },
+   {
+    "name": "given_name",
+    "means": "holder_first_name",
+    "decoy": false,
+    "values": [
+     "Agus",
+     "Putri",
+     "Andi"
+    ]
+   },
+   {
+    "name": "service_charge",
+    "means": "transaction_fee_amount",
+    "decoy": false,
+    "values": [
+     "25225",
+     "39399",
+     "7768"
+    ]
+   },
+   {
+    "name": "ledger_ref",
+    "means": "account_number",
+    "decoy": false,
+    "values": [
+     "2649644774",
+     "7003147981",
+     "8583551664"
+    ]
+   },
+   {
+    "name": "excess",
+    "means": "deductible_amount",
+    "decoy": false,
+    "values": [
+     "864000",
+     "278000",
+     "971000"
+    ]
+   },
+   {
+    "name": "born_on",
+    "means": "insured_birth_date",
+    "decoy": false,
+    "values": [
+     "1962-08-23",
+     "1977-09-18",
+     "1966-07-12"
+    ]
+   },
+   {
+    "name": "contract_ref",
+    "means": "policy_number",
+    "decoy": false,
+    "values": [
+     "POL-76855732",
+     "POL-42192187",
+     "POL-45486417"
+    ]
+   },
+   {
+    "name": "levy_rate",
+    "means": "premium_tax_rate",
+    "decoy": false,
+    "values": [
+     "0.14",
+     "0.03",
+     "0.11"
+    ]
+   },
+   {
+    "name": "base_charge",
+    "means": "base_premium",
+    "decoy": false,
+    "values": [
+     "4539909",
+     "7119811",
+     "2414563"
+    ]
+   },
+   {
+    "name": "surname",
+    "means": "holder_last_name",
+    "decoy": false,
+    "values": [
+     "Hidayat",
+     "Hakim",
+     "Tanjung"
+    ]
+   },
+   {
+    "name": "case_state",
+    "means": "claim_status_code",
+    "decoy": false,
+    "values": [
+     "P",
+     "A",
+     "P"
+    ]
+   },
+   {
+    "name": "effective_date",
+    "means": "coverage_start_date",
+    "decoy": false,
+    "values": [
+     "2024-07-11",
+     "2024-09-19",
+     "2024-09-15"
+    ]
+   },
+   {
+    "name": "state_region",
+    "means": "insured_province",
+    "decoy": false,
+    "values": [
+     "Jawa Tengah",
+     "DKI Jakarta",
+     "Jawa Barat"
+    ]
+   },
+   {
+    "name": "requested_payout",
+    "means": "claimed_amount",
+    "decoy": false,
+    "values": [
+     "17181030",
+     "60844205",
+     "12630570"
+    ]
+   },
+   {
+    "name": "rebate_rate",
+    "means": "discount_rate",
+    "decoy": false,
+    "values": [
+     "0.19",
+     "0.15",
+     "0.28"
+    ]
+   }
+  ],
+  "technical_terms-000": [
+   {
+    "name": "EVT_DT_LOSS",
+    "means": "claim_incident_date",
+    "decoy": false,
+    "values": [
+     "2025-01-11",
+     "2025-03-24",
+     "2025-05-06"
+    ]
+   },
+   {
+    "name": "OBJ_INFO_ADDR_Z",
+    "means": "postal_code",
+    "decoy": false,
+    "values": [
+     "54556",
+     "04721",
+     "33022"
+    ]
+   },
+   {
+    "name": "EVT_CASE_KEY",
+    "means": "claim_number",
+    "decoy": false,
+    "values": [
+     "CLM-2406181",
+     "CLM-9136494",
+     "CLM-5142303"
+    ]
+   },
+   {
+    "name": "PERIOD_FROM_X",
+    "means": "coverage_start_date",
+    "decoy": false,
+    "values": [
+     "2024-04-01",
+     "2024-09-25",
+     "2024-07-28"
+    ]
+   },
+   {
+    "name": "SLS_CHNL_KEY",
+    "means": "agent_id",
+    "decoy": false,
+    "values": [
+     "AGT47490",
+     "AGT71587",
+     "AGT18674"
+    ]
+   },
+   {
+    "name": "COV_UNIQ_KEY",
+    "means": "policy_number",
+    "decoy": false,
+    "values": [
+     "POL-93962155",
+     "POL-98784689",
+     "POL-30499869"
+    ]
+   },
+   {
+    "name": "VAL_UNIT_CD",
+    "means": "currency_code",
+    "decoy": false,
+    "values": [
+     "SGD",
+     "USD",
+     "IDR"
+    ]
+   },
+   {
+    "name": "PERIOD_TO_X",
+    "means": "coverage_end_date",
+    "decoy": false,
+    "values": [
+     "2025-09-11",
+     "2026-08-12",
+     "2026-04-07"
+    ]
+   },
+   {
+    "name": "LMT_VAL_MAX",
+    "means": "sum_insured_amount",
+    "decoy": false,
+    "values": [
+     "708896000",
+     "1305378000",
+     "84585000"
+    ]
+   },
+   {
+    "name": "EVT_AMT_REQ",
+    "means": "claimed_amount",
+    "decoy": false,
+    "values": [
+     "9974038",
+     "60023097",
+     "7990380"
+    ]
+   },
+   {
+    "name": "CHG_LVY_PCT",
+    "means": "premium_tax_rate",
+    "decoy": false,
+    "values": [
+     "0.19",
+     "0.18",
+     "0.01"
+    ]
+   },
+   {
+    "name": "LDG_OWNR_KEY",
+    "means": "account_number",
+    "decoy": false,
+    "values": [
+     "9299858744",
+     "1218290144",
+     "0383629312"
+    ]
+   },
+   {
+    "name": "PRTY_NM_2",
+    "means": "holder_last_name",
+    "decoy": false,
+    "values": [
+     "Halim",
+     "Purnomo",
+     "Pratama"
+    ]
+   },
+   {
+    "name": "EVT_AMT_DONE",
+    "means": "claim_paid_amount",
+    "decoy": false,
+    "values": [
+     "60144723",
+     "83203874",
+     "57580717"
+    ]
+   },
+   {
+    "name": "EVT_PHS_CD",
+    "means": "claim_status_code",
+    "decoy": false,
+    "values": [
+     "P",
+     "A",
+     "A"
+    ]
+   },
+   {
+    "name": "MVT_AMT_SVC",
+    "means": "transaction_fee_amount",
+    "decoy": false,
+    "values": [
+     "39431",
+     "27012",
+     "27977"
+    ]
+   },
+   {
+    "name": "PRTY_NM_1",
+    "means": "holder_first_name",
+    "decoy": false,
+    "values": [
+     "Nurul",
+     "Fitri",
+     "Siti"
+    ]
+   },
+   {
+    "name": "MVT_AMT_MAIN",
+    "means": "transaction_amount",
+    "decoy": false,
+    "values": [
+     "34321855",
+     "9615409",
+     "28407712"
+    ]
+   },
+   {
+    "name": "EVT_AMT_SELF",
+    "means": "deductible_amount",
+    "decoy": false,
+    "values": [
+     "181000",
+     "613000",
+     "246000"
+    ]
+   },
+   {
+    "name": "MVT_DT_POST",
+    "means": "transaction_date",
+    "decoy": false,
+    "values": [
+     "2025-07-21",
+     "2025-11-16",
+     "2025-05-20"
+    ]
+   }
+  ],
+  "hardest_noisy-000": [
+   {
+    "name": "kodeStatusKlaim",
+    "means": "claim_status_code",
+    "decoy": false,
+    "values": [
+     "A",
+     "P",
+     "P"
+    ]
+   },
+   {
+    "name": "internalRemark",
+    "means": "",
+    "decoy": true,
+    "values": [
+     "hold",
+     "checked",
+     "call back"
+    ]
+   },
+   {
+    "name": "claimed_amount",
+    "means": "claimed_amount",
+    "decoy": false,
+    "values": [
+     "83234592",
+     "52119614",
+     "34952854"
+    ]
+   },
+   {
+    "name": "polStDt",
+    "means": "coverage_start_date",
+    "decoy": false,
+    "values": [
+     "2024-04-16",
+     "2024-01-25",
+     "2024-05-21"
+    ]
+   },
+   {
+    "name": "moneyUnit",
+    "means": "currency_code",
+    "decoy": false,
+    "values": [
+     "IDR",
+     "IDR",
+     "IDR"
+    ]
+   },
+   {
+    "name": "CHG_AMT_RAW",
+    "means": "base_premium",
+    "decoy": false,
+    "values": [
+     "9354623",
+     "9477203",
+     "14936435"
+    ]
+   },
+   {
+    "name": "claim-number",
+    "means": "claim_number",
+    "decoy": false,
+    "values": [
+     "CLM-6750076",
+     "CLM-2365432",
+     "CLM-0834418"
+    ]
+   },
+   {
+    "name": "insured_birth_date",
+    "means": "insured_birth_date",
+    "decoy": false,
+    "values": [
+     "1986-01-13",
+     "1963-11-25",
+     "1984-01-21"
+    ]
+   },
+   {
+    "name": "premiumReceiptDate",
+    "means": "",
+    "decoy": true,
+    "values": [
+     "2024-12-15",
+     "2024-07-12",
+     "2024-12-29"
+    ]
+   },
+   {
+    "name": "claim_paid_amount",
+    "means": "claim_paid_amount",
+    "decoy": false,
+    "values": [
+     "66531567",
+     "9506633",
+     "88082225"
+    ]
+   },
+   {
+    "name": "cty",
+    "means": "insured_city",
+    "decoy": false,
+    "values": [
+     "Denpasar",
+     "Bandung",
+     "Denpasar"
+    ]
+   },
+   {
+    "name": "agentCommissionAmount",
+    "means": "",
+    "decoy": true,
+    "values": [
+     "1816000",
+     "1246000",
+     "1297000"
+    ]
+   },
+   {
+    "name": "premium_tax_rate",
+    "means": "premium_tax_rate",
+    "decoy": false,
+    "values": [
+     "0.16",
+     "0.11",
+     "0.09"
+    ]
+   },
+   {
+    "name": "contractRef",
+    "means": "policy_number",
+    "decoy": false,
+    "values": [
+     "POL-66234107",
+     "POL-56407664",
+     "POL-32483443"
+    ]
+   },
+   {
+    "name": "namaBelakang",
+    "means": "holder_last_name",
+    "decoy": false,
+    "values": [
+     "Tanjung",
+     "Tanjung",
+     "Nasution"
+    ]
+   },
+   {
+    "name": "discount_rate",
+    "means": "discount_rate",
+    "decoy": false,
+    "values": [
+     "0.15",
+     "0.22",
+     "0.01"
+    ]
+   },
+   {
+    "name": "transaction-fee-amount",
+    "means": "transaction_fee_amount",
+    "decoy": false,
+    "values": [
+     "44382",
+     "9063",
+     "25170"
+    ]
+   },
+   {
+    "name": "agent_id",
+    "means": "agent_id",
+    "decoy": false,
+    "values": [
+     "AGT24012",
+     "AGT14123",
+     "AGT93320"
+    ]
+   },
+   {
+    "name": "coverLimit",
+    "means": "sum_insured_amount",
+    "decoy": false,
+    "values": [
+     "1955770000",
+     "756184000",
+     "1541988000"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+output,chosen_input,method,expression,score,filled,truth_available,truth_input,field_correct
+policy_number,policy_number,copy,policy_number,0.9862,True,True,policy_number,True
+insured_full_name,holder_first_name|insured_gender,expression,"concat(holder_first_name, "" "", insured_gender)",0.0383,False,False,,True
+insured_birth_date,insured_birth_date,copy,insured_birth_date,0.9694,True,True,insured_birth_date,True
+insured_birth_year,insured_birth_date,expression,year(insured_birth_date),0.9706,True,True,insured_birth_date,True
+insured_gender,insured_gender,copy,insured_gender,0.9711,True,True,insured_gender,True
+insured_city,insured_city,copy,insured_city,0.9082,True,True,insured_city,True
+insured_province,insured_city,copy,insured_city,0.0,False,False,,True
+postal_code,postal_code,copy,postal_code,0.9706,True,True,postal_code,True
+insured_address,postal_code|insured_city,expression,"concat(insured_city, "", "", postal_code)",0.7541,True,False,,False
+coverage_start_date,coverage_start_date,copy,coverage_start_date,0.9671,True,True,coverage_start_date,True
+coverage_end_date,coverage_end_date,copy,coverage_end_date,0.9078,True,True,coverage_end_date,True
+coverage_days,coverage_end_date|coverage_start_date,expression,"days_between(coverage_start_date, coverage_end_date)",0.9945,True,True,coverage_start_date|coverage_end_date,True
+sum_insured_amount,sum_insured_amount,copy,sum_insured_amount,0.8983,True,True,sum_insured_amount,True
+currency_code,base_premium,copy,base_premium,0.1398,False,False,,True
+gross_premium,base_premium|discount_rate,expression,base_premium * (1 + discount_rate),0.2896,False,False,,True
+net_premium_after_discount,discount_rate|base_premium,expression,base_premium * (1 - discount_rate),0.9948,True,True,base_premium|discount_rate,True
+claim_number,claim_number,copy,claim_number,0.987,True,True,claim_number,True
+claim_incident_date,claim_incident_date,copy,claim_incident_date,0.9838,True,True,claim_incident_date,True
+claim_age_days,claim_incident_date|coverage_start_date,expression,"days_between(coverage_start_date, claim_incident_date)",0.9897,True,True,coverage_start_date|claim_incident_date,True
+claimed_amount,claimed_amount,copy,claimed_amount,0.9407,True,True,claimed_amount,True
+deductible_amount,claimed_amount,copy,claimed_amount,0.0,False,False,,True
+net_claim_payable,claimed_amount|claim_paid_amount,expression,claimed_amount - claim_paid_amount,0.1856,False,False,,True
+claim_paid_amount,claim_paid_amount,copy,claim_paid_amount,0.9829,True,True,claim_paid_amount,True
+claim_paid_ratio,base_premium|claim_paid_amount,expression,claim_paid_amount / base_premium,0.9605,True,True,claim_paid_amount|base_premium,True
+claim_status,claim_status_code,expression,"lookup(claim_status_code, {""A"": ""Approved"", ""R"": ""Rejected"", ""P"": ""Pending""})",0.9679,True,True,claim_status_code,True
+agent_id,agent_id,copy,agent_id,0.975,True,True,agent_id,True
+account_number,account_number,copy,account_number,0.9877,True,True,account_number,True
+transaction_date,claim_incident_date,copy,claim_incident_date,0.0,False,False,,True
+transaction_amount,transaction_amount,copy,transaction_amount,0.8892,True,True,transaction_amount,True
+transaction_fee_amount,transaction_amount,copy,transaction_amount,0.0,False,False,,True
+total_charge,transaction_amount|base_premium,expression,transaction_amount + base_premium,0.4776,False,False,,True
