@@ -40,6 +40,12 @@ def test_partner_text_cannot_forge_a_prompt_line():
     assert "x y" in rendered
 
 
+def test_a_data_dictionary_meaning_reaches_the_prompts():
+    assert "Meaning: base premium" in input_state("c", ["v0"], meaning="base premium")
+    rendered = file_state(extract([{"c": "v0"}], dictionary=(("c", "base premium"),)))
+    assert "Meaning: base premium" in rendered
+
+
 def test_choice_labels_and_option_text_hide_newlines():
     assert "\n" not in safe_label("a\nb")
     rendered = option_text({"src": "a\nb"}, [{"a\nb": 1}])

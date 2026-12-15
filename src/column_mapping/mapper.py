@@ -85,6 +85,7 @@ def score_columns(
             kind=column.type,
             unit=column.unit,
             null_rate=column.null_rate,
+            meaning=column.description,
             registry=registry,
         )
         res = decider.decide(state, [question])

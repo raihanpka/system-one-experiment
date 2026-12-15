@@ -41,6 +41,7 @@ DEFAULT_TEMPLATES = {
     "input_type": "Type: {{kind}}",
     "input_unit": "Unit: {{unit}}",
     "input_null_rate": "Null rate: {{null_rate}}",
+    "input_meaning": "Meaning: {{meaning}}",
     "input_samples": "Sample values: {{values}}",
     "file_header": "Input columns:",
     "file_row": "- {{name}} (type={{kind}}, unit={{unit}})\n  Sample values: {{values}}",
@@ -74,6 +75,7 @@ def input_state(
     kind: str | None = None,
     unit: str | None = None,
     null_rate: float | None = None,
+    meaning: str | None = None,
     registry=DEFAULT,
 ) -> str:
     lines = [registry.get("input_header").format(name=_safe(name, 120))]
@@ -83,6 +85,8 @@ def input_state(
         lines.append(registry.get("input_unit").format(unit=_safe(unit, 40)))
     if null_rate is not None:
         lines.append(registry.get("input_null_rate").format(null_rate=null_rate))
+    if meaning:
+        lines.append(registry.get("input_meaning").format(meaning=_safe(meaning, 300)))
     if values:
         lines.append(
             registry.get("input_samples").format(
@@ -123,14 +127,17 @@ def file_state(source, registry=DEFAULT) -> str:
         return pool_state(list(source[0]), source, registry)
     lines = [registry.get("file_header").template]
     for c in columns:
-        lines.append(
-            registry.get("file_row").format(
-                name=_safe(c.name, 120),
-                kind=_safe(c.type, 40),
-                unit=_safe(c.unit, 40),
-                values=", ".join(_safe(v, 80) for v in c.samples),
-            )
+        row = registry.get("file_row").format(
+            name=_safe(c.name, 120),
+            kind=_safe(c.type, 40),
+            unit=_safe(c.unit, 40),
+            values=", ".join(_safe(v, 80) for v in c.samples),
         )
+        if c.description:
+            row += "\n  " + registry.get("input_meaning").format(
+                meaning=_safe(c.description, 300)
+            )
+        lines.append(row)
     return "\n".join(lines)
 
 
