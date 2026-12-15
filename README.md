@@ -2,8 +2,7 @@
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![OpenRouter Decisions](https://img.shields.io/badge/OpenRouter-Decisions-purple)](https://openrouter.ai/docs/guides/features/decisions)
-[![LangGraph optional](https://img.shields.io/badge/LangGraph-optional-green)](https://docs.langchain.com/oss/python/langgraph/graph-api)
-[![DeepEval](https://img.shields.io/badge/DeepEval-no--judge-orange)](https://deepeval.com/)
+[![LangGraph](https://img.shields.io/badge/LangGraph-optional-green)](https://docs.langchain.com/oss/python/langgraph/graph-api)
 
 **Maps a partner's columns onto your target template, then decides every output field yes or no with a
 calibrated System One policy.**
