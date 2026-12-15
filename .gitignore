@@ -14,3 +14,4 @@ docs/TODO.md
 .deepeval/
 .DS_Store
 results/
+.commandcode/
