@@ -15,7 +15,19 @@ GENS = {"id", "pick", "date", "money", "rate"}
 KINDS = {"pass", "concat", "arith", "format", "lookup"}
 
 
-# the part of the synthetic template that is task input: output names, types, descriptions, and the code lists of its lookups
+# the data dictionary is task input: input column name -> what the partner says it means
+def dictionary_from_template(t: dict) -> tuple[tuple[str, str], ...]:
+    items = []
+    for source in (*t["sources"], *t.get("decoys", ())):
+        desc = source.get("desc", "").strip()
+        if not desc:
+            continue
+        for name in source.get("names", {}).values():
+            items.append((name, desc))
+    return tuple(sorted(items))
+
+
+# the part of the synthetic template that is task input: output names, types, descriptions, code lists, and dictionary
 def knowledge_from_template(t: dict) -> Knowledge:
     def maps(rule):
         if rule.get("op") == "lookup":
@@ -26,6 +38,7 @@ def knowledge_from_template(t: dict) -> Knowledge:
     return Knowledge(
         tuple(Output(o["name"], o["type"], o["description"]) for o in t["outputs"]),
         tuple(m for o in t["outputs"] for m in maps(o["rule"])),
+        dictionary=dictionary_from_template(t),
     )
 
 

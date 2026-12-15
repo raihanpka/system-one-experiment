@@ -99,6 +99,7 @@ def write_samples(
         base.tables,
         tuple(sorted(DEFAULT_TEMPLATES.items())),
         policy,
+        base.dictionary,
     ).save(knowledge_dir)
     for x in letters:
         write_case(cases[SAMPLES[x][0]], data_dir / "samples" / sample_folder(x))

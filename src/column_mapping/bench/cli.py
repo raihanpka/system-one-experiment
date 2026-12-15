@@ -106,14 +106,26 @@ def _map_table(ap, a, cfg, decider_factory=None) -> int:
     from ..table import read_header, read_table
     from .csvio import write_csv
 
+    knowledge_dir = Path(a.knowledge)
+    knowledge = Knowledge.load(knowledge_dir) if knowledge_dir.exists() else None
+    dictionary = knowledge.dictionary if knowledge else ()
     rows = read_table(a.table)
     if not rows:
         header = read_header(a.table)
         if a.schema:
+            meanings = dict(dictionary)
             _print_schema(
                 Schema(
                     tuple(
-                        Column(name, "unknown", "unknown", (), 0.0, 0)
+                        Column(
+                            name,
+                            "unknown",
+                            "unknown",
+                            (),
+                            0.0,
+                            0,
+                            meanings.get(name),
+                        )
                         for name in header
                     ),
                     0,
@@ -121,10 +133,8 @@ def _map_table(ap, a, cfg, decider_factory=None) -> int:
                 a.json,
             )
             return 0
-        knowledge_dir = Path(a.knowledge)
-        if not knowledge_dir.exists():
+        if knowledge is None:
             ap.error(f"knowledge folder not found: {knowledge_dir}")
-        knowledge = Knowledge.load(knowledge_dir)
         targets = [o.name for o in knowledge.outputs]
         out = Path(a.output)
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -147,14 +157,12 @@ def _map_table(ap, a, cfg, decider_factory=None) -> int:
             else f"0 rows, {len(targets)} target fields written -> {out}"
         )
         return 0
-    schema = extract(rows)
+    schema = extract(rows, dictionary=dictionary)
     if a.schema:
         _print_schema(schema, a.json)
         return 0
-    knowledge_dir = Path(a.knowledge)
-    if not knowledge_dir.exists():
+    if knowledge is None:
         ap.error(f"knowledge folder not found: {knowledge_dir}")
-    knowledge = Knowledge.load(knowledge_dir)
     fill = _knowledge_fill(knowledge, a, cfg)
     if decider_factory is None:
         try:
