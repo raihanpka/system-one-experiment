@@ -17,6 +17,9 @@ class Column:
     samples: tuple[str, ...]
     null_rate: float
     distinct: int
+    description: str | None = (
+        None  # from an optional data dictionary, never from the template rule
+    )
 
 
 @dataclass(frozen=True)
@@ -42,9 +45,10 @@ def _samples(values, k: int = 5) -> tuple[str, ...]:
     return tuple(str(values[i]) for i in idx)
 
 
-def extract(rows: list[dict], sample_k: int = 5) -> Schema:
+def extract(rows: list[dict], sample_k: int = 5, dictionary=None) -> Schema:
     if not rows:
         return Schema((), 0)
+    meanings = dict(dictionary or ())
     columns = []
     for name in rows[0]:
         values = [r.get(name) for r in rows]
@@ -57,6 +61,7 @@ def extract(rows: list[dict], sample_k: int = 5) -> Schema:
                 samples=_samples(values, sample_k),
                 null_rate=round(1 - len(present) / len(values), 4),
                 distinct=len({str(v) for v in present}),
+                description=meanings.get(name),
             )
         )
     return Schema(tuple(columns), len(rows))

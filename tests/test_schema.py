@@ -23,6 +23,16 @@ def test_extract_reads_type_unit_samples_nulls_and_distinct():
     assert s.units()["fee"] == "amount"
 
 
+def test_a_data_dictionary_adds_a_meaning_without_changing_type_or_unit():
+    s = extract(
+        [{"CHG_AMT_RAW": "14997592"}],
+        dictionary=(("CHG_AMT_RAW", "base premium before tax and discount"),),
+    )
+    column = s.column("CHG_AMT_RAW")
+    assert column.description == "base premium before tax and discount"
+    assert column.unit == "amount" and column.type == "number"
+
+
 def test_a_small_or_empty_file_does_not_fail():
     assert extract([]).columns == ()
     one = extract([{"x": "1"}])

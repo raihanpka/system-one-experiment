@@ -46,7 +46,7 @@ class Pipeline:
             self.decider,
             rows,
             self.knowledge,
-            schema or extract(rows),
+            schema or extract(rows, dictionary=self.knowledge.dictionary),
             self.registry,
         )
 
@@ -63,12 +63,12 @@ class Pipeline:
             matrix,
             self.knowledge,
             kinds or self.kinds(),
-            schema or extract(rows),
+            schema or extract(rows, dictionary=self.knowledge.dictionary),
             self.registry,
         )
 
     def run(self, rows: list[dict]) -> Mapping:
-        schema = extract(rows)
+        schema = extract(rows, dictionary=self.knowledge.dictionary)
         matrix, _ = self.score(rows, schema)
         fields = self.decide(rows, matrix, self.kinds(), schema)
         return Mapping(
